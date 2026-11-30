@@ -1,0 +1,2013 @@
+{
+  "generatedFor": "sohaila-website-v2",
+  "sourceRoot": "D:\\Projects\\Sohaila",
+  "v2Root": "D:\\Projects\\Sohaila\\sohaila-website-v2",
+  "summary": {
+    "totalEntries": 200,
+    "available": 189,
+    "missing": 7,
+    "duplicateSkip": 4
+  },
+  "assets": [
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-light.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\logo-light.png",
+      "assetType": "brand-logo",
+      "intendedPageOrSection": "global/header-footer-dark-surfaces",
+      "themeCompatibility": "dark-surfaces",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-dark.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\logo-dark.png",
+      "assetType": "brand-logo",
+      "intendedPageOrSection": "global/header-footer-light-surfaces",
+      "themeCompatibility": "light-surfaces",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-reveal-light.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\logo-reveal-light.png",
+      "assetType": "brand-logo-reveal",
+      "intendedPageOrSection": "global/page-transition",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-reveal-fuchsia.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\logo-reveal-fuchsia.png",
+      "assetType": "brand-logo-reveal",
+      "intendedPageOrSection": "global/page-transition",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\sohaila_logo_reveal_light.svg",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\sohaila_logo_reveal_light.svg",
+      "assetType": "brand-logo-reveal-svg",
+      "intendedPageOrSection": "global/page-transition",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\sohaila_logo_reveal_fuchsia.svg",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\logos\\sohaila_logo_reveal_fuchsia.svg",
+      "assetType": "brand-logo-reveal-svg",
+      "intendedPageOrSection": "global/page-transition",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\brand-guideline.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\reference\\brand-guidelines.png",
+      "assetType": "brand-guidelines",
+      "intendedPageOrSection": "planning/reference",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\hero\\sohaila-hero.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\hero\\sohaila-hero.png",
+      "assetType": "portrait",
+      "intendedPageOrSection": "home/hero",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\about\\sohaila-about.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\about\\sohaila-about.png",
+      "assetType": "portrait",
+      "intendedPageOrSection": "about/introduction",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\about\\sohaila-about-spread.jpg",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\about\\sohaila-about-spread.jpg",
+      "assetType": "portrait",
+      "intendedPageOrSection": "home/about-me",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\about us image.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\about\\about-us-image.png",
+      "assetType": "portrait",
+      "intendedPageOrSection": "about/alternate",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\about\\sohaila-contact.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\contact\\sohaila-contact.png",
+      "assetType": "portrait",
+      "intendedPageOrSection": "work-with-me/contact",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\about\\multi-market-map.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\markets\\multi-market-map.png",
+      "assetType": "map",
+      "intendedPageOrSection": "home/industries-markets",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\about\\sohaila-credentials.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\certifications\\sohaila-credentials-collage.png",
+      "assetType": "credentials-collage",
+      "intendedPageOrSection": "home/education-credentials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections\\why-01-mindset.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\why\\why-01-mindset.png",
+      "assetType": "illustration",
+      "intendedPageOrSection": "about/why-work-with-me",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections\\why-02-expertise.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\why\\why-02-expertise.png",
+      "assetType": "illustration",
+      "intendedPageOrSection": "about/why-work-with-me",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections\\why-03-integrated.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\why\\why-03-integrated.png",
+      "assetType": "illustration",
+      "intendedPageOrSection": "about/why-work-with-me",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections\\why-04-leadership.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\photography\\why\\why-04-leadership.png",
+      "assetType": "illustration",
+      "intendedPageOrSection": "about/why-work-with-me",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\alejon.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\alejon.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\avene.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\avene.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\bioderma.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\bioderma.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\dear-skin-care.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\dear-skin-care.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\kitti-mom-kids.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\kitti-mom-kids.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\kitti.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\kitti.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\myvi.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\myvi.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\now-egypt.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\now-egypt.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\nutrascience.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\nutrascience.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\ts-beauty-shop.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\ts-beauty-shop.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\care-beauty\\vabilla.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\care-beauty\\vabilla.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\corporate\\kelloggs.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\corporate\\kelloggs.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\corporate\\lexus.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\corporate\\lexus.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\corporate\\talabat.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\corporate\\talabat.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\corporate\\wuuzz.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\corporate\\wuuzz.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\government-01.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\government-01.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\government-02.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\government-02.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\government-03.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\government-03.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\government-04.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\government-04.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\government-06.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\government-06.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\government\\sada-al-wadi.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\government\\sada-al-wadi.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\almehwar-hospital.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\almehwar-hospital.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\el-nada-hospital.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\el-nada-hospital.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\healthcare-01.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\healthcare-01.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\healthcare-07.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\healthcare-07.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\my-child-center.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\my-child-center.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\qaitbay-hospital.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\qaitbay-hospital.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\healthcare\\rofayda-hospital.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\healthcare\\rofayda-hospital.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\ahmed-darwish.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\ahmed-darwish.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\aya-mamdouh.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\aya-mamdouh.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-abdallah-shaheer.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-abdallah-shaheer.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-islam-mohamed.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-islam-mohamed.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-karim-sayed.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-karim-sayed.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-mahmoud-sayed.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-mahmoud-sayed.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-nour.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-nour.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-rami-nakhla.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-rami-nakhla.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\dr-ramy-saeed.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\dr-ramy-saeed.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\eleonora-attar.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\eleonora-attar.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\ghizlan-guenez.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\ghizlan-guenez.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\lina-bayazid.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\lina-bayazid.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\luciana-habib.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\luciana-habib.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\mohamed-abouelregal.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\mohamed-abouelregal.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\mohamed-roshdy.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\mohamed-roshdy.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\nilly-shams.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\nilly-shams.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\noha-el-batrawi.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\noha-el-batrawi.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\rajaeibahaj.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\rajaeibahaj.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\randa-azar.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\randa-azar.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\sewar-amer.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\sewar-amer.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\sherif-helal.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\sherif-helal.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\sole-fine-works.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\sole-fine-works.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\personal\\yamankunbargi25.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\personal\\yamankunbargi25.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\creative-interiors.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\creative-interiors.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\d-logo.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\d-logo.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\hs-real-estate.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\hs-real-estate.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\kayan.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\kayan.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\marseille-group.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\marseille-group.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\masters.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\masters.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\maven.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\maven.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\seredo.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\seredo.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\sole-fine-works.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\sole-fine-works.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\real-estate\\vento.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\real-estate\\vento.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\al-malakiya.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\al-malakiya.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\arab-downtown.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\arab-downtown.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\dinamo.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\dinamo.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\fahim.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\fahim.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\first-rider.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\first-rider.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\first-vet.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\first-vet.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\mzad-arab.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\mzad-arab.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\noa.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\noa.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\plasti-co-pack.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\plasti-co-pack.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\plastihub.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\plastihub.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\qatar-filters.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\qatar-filters.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\royal-pet.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\royal-pet.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\royal-vet-clinic.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\royal-vet-clinic.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\startup-08.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\startup-08.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\startup-13.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\startup-13.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\the-pro-english.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\the-pro-english.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\clients\\startups\\wingoo.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\client-logos\\startups\\wingoo.png",
+      "assetType": "client-logo",
+      "intendedPageOrSection": "home/trusted-by + selected-work",
+      "themeCompatibility": "needs-dark-mode-treatment",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-01.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-01.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-02.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-02.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-03.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-03.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-04.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-04.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-05.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-05.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-06.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-06.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-07.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-07.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-08.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-08.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-09.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-09.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-10.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-10.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-11.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-11.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-12.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-12.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-13.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-13.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-14.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-14.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-15.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-15.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-16.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-16.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-17.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-17.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-18.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-18.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-19.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-19.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-20.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-20.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-21.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-21.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-22.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-22.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-23.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-23.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-24.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-24.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-25.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-25.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\results\\result-26.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\results\\result-26.png",
+      "assetType": "results-evidence",
+      "intendedPageOrSection": "selected-work/results",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-01.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-01.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-02.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-02.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-03.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-03.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-04.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-04.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-05.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-05.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-06.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-06.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-07.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-07.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-08.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-08.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-09.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-09.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-10.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-10.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-11.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-11.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-12.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-12.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-13.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-13.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-14.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-14.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-15.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-15.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-16.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-16.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-17.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-17.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-18.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-18.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-19.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-19.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-20.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-20.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-21.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-21.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-22.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-22.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-23.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-23.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-24.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-24.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-25.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-25.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-26.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-26.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-27.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-27.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-28.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-28.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-29.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-29.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-30.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-30.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-31.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-31.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-32.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-32.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-33.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-33.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-34.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-34.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-35.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-35.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-36.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-36.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-37.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-37.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-38.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-38.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-39.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-39.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-40.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-40.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-41.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-41.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-42.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-42.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-43.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-43.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-44.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-44.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-45.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-45.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-46.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-46.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-47.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-47.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-48.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-48.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-49.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-49.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-50.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-50.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-51.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-51.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\testimonials\\testimonial-52.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\testimonials\\testimonial-52.png",
+      "assetType": "testimonial-screenshot",
+      "intendedPageOrSection": "selected-work/testimonials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\brand-strategy.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\brand-strategy.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\marketing-strategy.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\marketing-strategy.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\business-growth.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\business-growth.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\product-offer.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\product-offer.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\digital-marketing.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\digital-marketing.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\expertise\\sales-funnels.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\expertise\\sales-funnels.png",
+      "assetType": "expertise-icon",
+      "intendedPageOrSection": "home/strategic-expertise + expertise",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Philosophy\\business-first.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\philosophy\\business-first.png",
+      "assetType": "philosophy-icon",
+      "intendedPageOrSection": "expertise/strategic-philosophy",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Philosophy\\positioning.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\philosophy\\positioning.png",
+      "assetType": "philosophy-icon",
+      "intendedPageOrSection": "expertise/strategic-philosophy",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Philosophy\\products.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\philosophy\\products.png",
+      "assetType": "philosophy-icon",
+      "intendedPageOrSection": "expertise/strategic-philosophy",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Philosophy\\strategy-action.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\philosophy\\strategy-action.png",
+      "assetType": "philosophy-icon",
+      "intendedPageOrSection": "expertise/strategic-philosophy",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Strategic Approach\\01_discover_diagnose.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\approach\\01_discover_diagnose.png",
+      "assetType": "approach-step",
+      "intendedPageOrSection": "expertise/strategic-approach",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Strategic Approach\\02_define_position.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\approach\\02_define_position.png",
+      "assetType": "approach-step",
+      "intendedPageOrSection": "expertise/strategic-approach",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Strategic Approach\\03_develop_plan.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\approach\\03_develop_plan.png",
+      "assetType": "approach-step",
+      "intendedPageOrSection": "expertise/strategic-approach",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Strategic Approach\\04_lead_execute.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\approach\\04_lead_execute.png",
+      "assetType": "approach-step",
+      "intendedPageOrSection": "expertise/strategic-approach",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\brand\\Strategic Approach\\05_measure_optimize.png",
+      "proposedV2Path": "D:\\Projects\\Sohaila\\sohaila-website-v2\\assets\\case-studies\\approach\\05_measure_optimize.png",
+      "assetType": "approach-step",
+      "intendedPageOrSection": "expertise/strategic-approach",
+      "themeCompatibility": "both",
+      "availabilityStatus": "available",
+      "notes": "",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "fonts/*",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/fonts",
+      "assetType": "font-file",
+      "intendedPageOrSection": "global",
+      "themeCompatibility": "both",
+      "availabilityStatus": "missing",
+      "notes": "No self-hosted fonts; V1 uses Google Fonts Barlow Condensed, DM Sans, Noto Sans Arabic",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "icons/*",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/icons",
+      "assetType": "icon",
+      "intendedPageOrSection": "global",
+      "themeCompatibility": "both",
+      "availabilityStatus": "missing",
+      "notes": "No icon pack or favicon in V1",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "certifications/individual-badges",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/certifications",
+      "assetType": "certification-badge",
+      "intendedPageOrSection": "home/education-credentials",
+      "themeCompatibility": "both",
+      "availabilityStatus": "missing",
+      "notes": "Only collage exists; SOW expects Google/Meta cert presentation",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "reference/brand-guidelines.pdf",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/reference/brand-guidelines.pdf",
+      "assetType": "pdf",
+      "intendedPageOrSection": "planning",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "missing",
+      "notes": "Only brand-guideline.png available",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "reference/website-flow.*",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/reference",
+      "assetType": "document",
+      "intendedPageOrSection": "planning",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "missing",
+      "notes": "Website Flow document not found in workspace",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "reference/design-references/reference-01.png",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/reference/design-references",
+      "assetType": "design-reference",
+      "intendedPageOrSection": "planning",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "missing",
+      "notes": "Empty folder",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "insights content assets",
+      "proposedV2Path": "D:/Projects/Sohaila/sohaila-website-v2/assets",
+      "assetType": "content",
+      "intendedPageOrSection": "insights",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "missing",
+      "notes": "Insights page has no V1 content or dedicated assets",
+      "isDuplicateOf": null
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections assets\\light logo.png",
+      "proposedV2Path": "DO_NOT_COPY",
+      "assetType": "duplicate",
+      "intendedPageOrSection": "n/a",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "duplicate-skip",
+      "notes": "Byte-identical duplicate; do not copy",
+      "isDuplicateOf": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-light.png"
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections assets\\dark logo.png",
+      "proposedV2Path": "DO_NOT_COPY",
+      "assetType": "duplicate",
+      "intendedPageOrSection": "n/a",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "duplicate-skip",
+      "notes": "Byte-identical duplicate; do not copy",
+      "isDuplicateOf": "D:\\Projects\\Sohaila\\assets\\images\\brand\\logo-dark.png"
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections assets\\brand guide line.png",
+      "proposedV2Path": "DO_NOT_COPY",
+      "assetType": "duplicate",
+      "intendedPageOrSection": "n/a",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "duplicate-skip",
+      "notes": "Byte-identical duplicate; do not copy",
+      "isDuplicateOf": "D:\\Projects\\Sohaila\\assets\\images\\brand\\brand-guideline.png"
+    },
+    {
+      "originalPath": "D:\\Projects\\Sohaila\\assets\\images\\sections assets\\hero.png",
+      "proposedV2Path": "DO_NOT_COPY",
+      "assetType": "duplicate",
+      "intendedPageOrSection": "n/a",
+      "themeCompatibility": "n/a",
+      "availabilityStatus": "duplicate-skip",
+      "notes": "Byte-identical duplicate; do not copy",
+      "isDuplicateOf": "D:\\Projects\\Sohaila\\assets\\images\\hero\\sohaila-hero.png"
+    }
+  ]
+}

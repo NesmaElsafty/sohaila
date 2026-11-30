@@ -1,0 +1,835 @@
+{
+  "meta": {
+    "project": "sohaila-website-v2",
+    "purpose": "Approved structure + content verification artifact (not a runtime dependency)",
+    "authorityOrder": [
+      "latest-explicit-client-requirements",
+      "scope-of-work",
+      "brand-guidelines",
+      "approved-content-files",
+      "v1-website",
+      "v1-docs"
+    ],
+    "generatedAt": "2026-11-30",
+    "notes": [
+      "Homepage section 07 is removed and must not be restored.",
+      "Do not rewrite locked text fields marked status=locked.",
+      "status values: locked | candidate-from-v1 | missing | conflict | pending-approval"
+    ]
+  },
+  "sitemap": [
+    {
+      "id": "home",
+      "labelEn": "Home",
+      "labelAr": null,
+      "file": "index.html",
+      "labelArStatus": "missing"
+    },
+    {
+      "id": "about",
+      "labelEn": "About",
+      "labelAr": null,
+      "file": "about.html",
+      "labelArStatus": "missing"
+    },
+    {
+      "id": "expertise",
+      "labelEn": "Expertise",
+      "labelAr": null,
+      "file": "expertise.html",
+      "labelArStatus": "missing"
+    },
+    {
+      "id": "selected-work",
+      "labelEn": "Selected Work",
+      "labelAr": null,
+      "file": "selected-work.html",
+      "labelArStatus": "missing"
+    },
+    {
+      "id": "insights",
+      "labelEn": "Insights",
+      "labelAr": null,
+      "file": "insights.html",
+      "labelArStatus": "missing"
+    },
+    {
+      "id": "work-with-me",
+      "labelEn": "Work With Me",
+      "labelAr": null,
+      "file": "work-with-me.html",
+      "labelArStatus": "missing"
+    }
+  ],
+  "pages": {
+    "home": {
+      "id": "home",
+      "sections": [
+        {
+          "order": 1,
+          "id": "home.hero",
+          "title": "Hero & Positioning",
+          "active": true,
+          "source": "scope-of-work",
+          "ctas": [
+            {
+              "id": "home.hero.cta.work-with-me",
+              "textEn": "Work With Me",
+              "textAr": null,
+              "status": "locked"
+            },
+            {
+              "id": "home.hero.cta.explore-work",
+              "textEn": "Explore My Work",
+              "textAr": null,
+              "status": "locked"
+            }
+          ],
+          "counters": [
+            {
+              "id": "home.hero.counter.years",
+              "value": "12+",
+              "labelEn": "Years of Experience",
+              "status": "locked"
+            },
+            {
+              "id": "home.hero.counter.projects",
+              "value": "600+",
+              "labelEn": "Projects & Engagements",
+              "status": "locked"
+            },
+            {
+              "id": "home.hero.counter.since",
+              "value": "2014",
+              "labelEn": "Working Since 2014",
+              "status": "locked"
+            },
+            {
+              "id": "home.hero.counter.markets",
+              "value": "6+",
+              "labelEn": "Regional Markets",
+              "status": "locked"
+            }
+          ],
+          "conflicts": [
+            {
+              "id": "C05",
+              "detail": "V1 hero CTAs differ (Explore Expertise / View Portfolio / Contact)",
+              "authoritative": "scope-of-work"
+            },
+            {
+              "id": "C06",
+              "detail": "V1 home only shows 2 counters",
+              "authoritative": "scope-of-work"
+            }
+          ],
+          "candidateIdentity": {
+            "name": "SOHAILA HALIM",
+            "roleEn": "Brand, Marketing & Business Growth Strategist",
+            "taglineEn": "Building Brands. Shaping Strategies. Driving Growth.",
+            "status": "candidate-from-v1-and-brand-guidelines",
+            "sources": [
+              "v1/index.html",
+              "brand-guideline.png",
+              "page-content.js"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "id": "home.credibility",
+          "title": "Credibility Metrics",
+          "active": true,
+          "source": "scope-of-work",
+          "industries": [
+            {
+              "id": "ind.high-ticket",
+              "nameEn": "High-Ticket & Education",
+              "subEn": [
+                "Coaches",
+                "Consultants",
+                "Training",
+                "Personal Brands"
+              ]
+            },
+            {
+              "id": "ind.healthcare",
+              "nameEn": "Healthcare & Medical",
+              "subEn": [
+                "Hospitals",
+                "Clinics",
+                "Healthcare Products"
+              ]
+            },
+            {
+              "id": "ind.real-estate",
+              "nameEn": "Real Estate & Engineering",
+              "subEn": [
+                "Developers",
+                "Construction",
+                "Architecture",
+                "Interior Design"
+              ]
+            },
+            {
+              "id": "ind.retail",
+              "nameEn": "Retail & Consumer Brands",
+              "subEn": [
+                "FMCG",
+                "Beauty",
+                "Skincare",
+                "E-commerce"
+              ]
+            },
+            {
+              "id": "ind.corporate",
+              "nameEn": "Corporate & B2B",
+              "subEn": [
+                "Manufacturing",
+                "Professional Services",
+                "Industrial Businesses"
+              ]
+            },
+            {
+              "id": "ind.digital",
+              "nameEn": "Digital Platforms",
+              "subEn": [
+                "Apps",
+                "Marketplaces",
+                "Technology"
+              ]
+            },
+            {
+              "id": "ind.government",
+              "nameEn": "Government & Public Sector",
+              "subEn": [
+                "Institutional Projects",
+                "Digital Services"
+              ]
+            },
+            {
+              "id": "ind.media",
+              "nameEn": "Media & Creative Industries",
+              "subEn": [
+                "Marketing Agencies",
+                "Media",
+                "Creative Services"
+              ]
+            }
+          ],
+          "arabicStatus": "missing"
+        },
+        {
+          "order": 3,
+          "id": "home.trusted-by",
+          "title": "Trusted By",
+          "active": true,
+          "source": "scope-of-work",
+          "categoriesEn": [
+            "Corporate Brands",
+            "Healthcare",
+            "High-Ticket Businesses",
+            "Real Estate",
+            "Consumer Brands"
+          ],
+          "assets": "v1 client logos (78) — remap to 5 SOW categories",
+          "arabicStatus": "missing"
+        },
+        {
+          "order": 4,
+          "id": "home.about-me",
+          "title": "About Me",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "BEYOND THE STRATEGY",
+            "headline": "I Don't Just Build Marketing Strategies. I Build the Thinking Behind Business Growth",
+            "p1": "Sohaila Halim, a Brand, Marketing & Business Growth Strategist with 12+ years of experience helping businesses and industry experts navigate competitive markets, build stronger brands, and unlock sustainable growth opportunities.",
+            "p2": "My approach connects business objectives, market intelligence, brand positioning, and customer acquisition into integrated strategies designed to create measurable commercial value."
+          },
+          "status": "locked",
+          "arabicStatus": "missing",
+          "v1AlternateBio": {
+            "status": "candidate-from-v1",
+            "note": "Richer about-spread paragraphs exist in index.html — do not silently replace SOW without approval"
+          }
+        },
+        {
+          "order": 5,
+          "id": "home.strategic-expertise",
+          "title": "Strategic Expertise",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "WHAT I BRING TO YOUR BUSINESS",
+            "headline": "Strategy Across Every Dimension of Growth"
+          },
+          "cards": [
+            {
+              "id": "exp.brand",
+              "titleEn": "Brand Strategy & Positioning",
+              "descEn": "Building distinctive brands, competitive market positions, and compelling value propositions."
+            },
+            {
+              "id": "exp.marketing",
+              "titleEn": "Marketing Strategy & Market Development",
+              "descEn": "Designing integrated strategies that connect business priorities with market opportunities."
+            },
+            {
+              "id": "exp.growth",
+              "titleEn": "Business Growth & Development",
+              "descEn": "Identifying growth opportunities, optimizing commercial models, and supporting business expansion."
+            },
+            {
+              "id": "exp.product",
+              "titleEn": "Product & Offer Development",
+              "descEn": "Transforming expertise and business capabilities into valuable, market-ready offers."
+            },
+            {
+              "id": "exp.funnels",
+              "titleEn": "Customer Acquisition & Sales Funnels",
+              "descEn": "Building conversion-focused acquisition systems that connect demand generation with revenue."
+            },
+            {
+              "id": "exp.leadership",
+              "titleEn": "Strategic Marketing Leadership",
+              "descEn": "Providing strategic direction, campaign oversight, and cross-functional execution leadership."
+            }
+          ],
+          "status": "locked",
+          "conflicts": [
+            {
+              "id": "C03",
+              "detail": "V1 uses Digital Marketing & Creative Strategy and Sales Funnels & Customer Acquisition naming",
+              "authoritative": "scope-of-work"
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "id": "home.business-impact",
+          "title": "Business Impact & Results",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "BEYOND VISIBILITY",
+            "headline": "The Value Is in the Business Impact",
+            "body": "From strengthening market positioning to accelerating customer acquisition and developing scalable revenue opportunities, every strategy is designed around meaningful business outcomes."
+          },
+          "status": "locked",
+          "v1ImpactCards": {
+            "status": "candidate-from-v1",
+            "items": [
+              "Build Stronger Market Positions",
+              "Develop More Valuable Products & Offers",
+              "Acquire & Convert the Right Customers",
+              "Unlock Business Growth Opportunities"
+            ]
+          }
+        },
+        {
+          "order": 7,
+          "id": "home.selected-case-studies",
+          "title": "Selected Case Studies",
+          "active": false,
+          "removed": true,
+          "source": "scope-of-work",
+          "rule": "Do not restore on homepage. Selected Work page remains."
+        },
+        {
+          "order": 8,
+          "id": "home.industries-markets",
+          "title": "Industries & Markets",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "CROSS-INDUSTRY EXPERIENCE",
+            "headline": "Different Industries. One Strategic Mindset",
+            "body": "Working across industries has shaped my ability to recognize market patterns, uncover competitive opportunities, and adapt growth strategies to different business models.",
+            "marketsTitle": "Markets I've Worked Across"
+          },
+          "status": "locked",
+          "mapAsset": "assets/images/about/multi-market-map.png",
+          "v1MarketsCandidate": [
+            "Libya",
+            "Egypt",
+            "Jordan",
+            "Saudi Arabia",
+            "Kuwait",
+            "Qatar",
+            "UAE",
+            "Oman"
+          ]
+        },
+        {
+          "order": 9,
+          "id": "home.education-credentials",
+          "title": "Education & Professional Credentials",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "PROFESSIONAL FOUNDATION",
+            "headline": "Strategic Thinking Backed by Continuous Learning"
+          },
+          "google": "Google Digital Marketing & Advertising Certifications",
+          "meta": [
+            "Meta Marketing & Advertising Certifications",
+            "Meta Certified Media Planning Professional"
+          ],
+          "qualifications": [
+            "Master of Business Administration (MBA) – AI | AAST Arab Academy for Science, Technology, and Maritime Transport",
+            "Mini Master of Business Administration (MBA) – Marketing | Uppsala University, Sweden",
+            "Neuromarketing Specialization | Harvard University, USA",
+            "Project Management Professional (PMP) – Project Management Training | ESLSCA University, Egypt",
+            "Professional Marketing Diploma | The American University in Cairo (AUC)",
+            "Google Certified Marketing Professional | Google"
+          ],
+          "experience": {
+            "titleEn": "Former Media Consultant at Facebook",
+            "textEn": "Professional experience in digital marketing, advertising strategy, and performance-driven marketing solutions."
+          },
+          "status": "locked",
+          "conflicts": [
+            {
+              "id": "C04",
+              "detail": "V1 About credentials list is shorter / differently worded",
+              "authoritative": "scope-of-work"
+            }
+          ]
+        },
+        {
+          "order": 10,
+          "id": "home.work-with-me",
+          "title": "Work With Me",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "WAYS TO COLLABORATE",
+            "headline": "The Right Strategic Partnership for Your Next Stage of Growth.",
+            "explore": "Explore My Services",
+            "intro": "From focused strategic consultations to comprehensive marketing development and ongoing leadership, explore tailored services designed to solve business challenges, strengthen market positioning, and unlock sustainable growth."
+          },
+          "services": [
+            {
+              "id": "svc.partnership.consultation",
+              "group": "strategic-partnership",
+              "labelEn": "01 · One-to-One Advisory",
+              "titleEn": "Strategic Marketing Consultation",
+              "descEn": "Get expert strategic direction to address your most pressing marketing and business challenges.",
+              "includesEn": [
+                "Business & marketing assessment",
+                "Brand positioning and growth opportunities",
+                "Strategic recommendations and priorities",
+                "Actionable next-step guidance"
+              ],
+              "outcomeEn": "Clarity, direction, and a practical roadmap for your next decisions.",
+              "price": "",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.partnership.strategy",
+              "group": "strategic-partnership",
+              "labelEn": "02 · Project-Based Engagement",
+              "titleEn": "Brand & Marketing Strategy Development",
+              "descEn": "Build a comprehensive strategy that connects your brand, marketing efforts, and commercial objectives.",
+              "includesEn": [
+                "Market research & competitive analysis",
+                "Brand positioning & messaging",
+                "Integrated digital marketing strategy",
+                "Customer journey, funnel & growth roadmap"
+              ],
+              "outcomeEn": "A structured, execution-ready strategic plan aligned with your business goals.",
+              "price": "",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.partnership.retainer",
+              "group": "strategic-partnership",
+              "labelEn": "03 · Monthly Strategic Retainer",
+              "titleEn": "Ongoing Marketing & Growth Partnership",
+              "descEn": "Access continuous strategic support to lead marketing initiatives, optimize performance, and accelerate growth.",
+              "includesEn": [
+                "Monthly marketing planning & direction",
+                "Campaign development and oversight",
+                "Performance analysis & optimization",
+                "Growth initiatives & strategic advisory"
+              ],
+              "outcomeEn": "Consistent strategic direction, coordinated execution, and ongoing performance improvement.",
+              "price": "/month",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.partnership.fractional",
+              "group": "strategic-partnership",
+              "labelEn": "04 · Executive-Level Partnership",
+              "titleEn": "Fractional Marketing Leadership",
+              "descEn": "Bring senior-level strategic marketing leadership into your business without hiring a full-time executive.",
+              "includesEn": [
+                "Marketing leadership & strategic planning",
+                "Team direction and cross-functional alignment",
+                "Budget and performance oversight",
+                "Growth strategy & executive advisory"
+              ],
+              "outcomeEn": "Stronger marketing leadership, accountability, and alignment with business objectives.",
+              "price": ",000",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.special.copy",
+              "group": "specialized",
+              "labelEn": "01 / Messaging & Conversion",
+              "titleEn": "High-Ticket Sales Copywriting",
+              "descEn": "Persuasive, conversion-focused copy designed to position premium offers, communicate value, and drive qualified prospects toward purchase decisions.",
+              "includesEn": [
+                "VSL Scripts & Sales Pages",
+                "Landing Pages & Offer Messaging",
+                "Email & WhatsApp Sales Sequences",
+                "Paid Ad Scripts & Conversion Copy"
+              ],
+              "price": "",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.special.funnel",
+              "group": "specialized",
+              "labelEn": "02 / Funnel Strategy & Architecture",
+              "titleEn": "High-Ticket Funnel Development",
+              "descEn": "Strategic customer acquisition and conversion funnels designed to turn audience interest into qualified leads, booked calls, and high-value sales opportunities.",
+              "includesEn": [
+                "Low-Ticket to High-Ticket Funnels",
+                "Webinar & Challenge Funnels",
+                "Lead Magnet & Assessment Funnels",
+                "Booking, Upsell & Follow-Up Journeys"
+              ],
+              "price": ",000",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.special.ads",
+              "group": "specialized",
+              "labelEn": "03 / Performance Marketing",
+              "titleEn": "High-Ticket Advertising Campaigns",
+              "descEn": "Strategic advertising campaigns built to attract qualified prospects, generate demand for premium offers, and optimize acquisition performance.",
+              "includesEn": [
+                "Campaign Strategy & Audience Segmentation",
+                "Creative Angles & Advertising Scripts",
+                "Retargeting & Lead Qualification",
+                "Campaign Performance & Funnel Optimization"
+              ],
+              "price": "",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.special.brand-ads",
+              "group": "specialized",
+              "labelEn": "04 / Brand & Performance",
+              "titleEn": "Business Brand Advertising & Growth",
+              "descEn": "Integrated advertising solutions designed to strengthen brand visibility, acquire customers, and support measurable business growth.",
+              "includesEn": [
+                "Paid Media Strategy & Campaign Planning",
+                "Brand Awareness & Lead Generation",
+                "Multi-Platform Campaign Development",
+                "Performance Analysis & Optimization"
+              ],
+              "price": "",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            },
+            {
+              "id": "svc.special.offer",
+              "group": "specialized",
+              "labelEn": "05 / Offer Strategy",
+              "titleEn": "High-Ticket Product & Offer Development",
+              "descEn": "Transform professional expertise into strategically positioned, high-value offers supported by a clear product ecosystem and customer journey.",
+              "includesEn": [
+                "Premium Offer Positioning",
+                "Product Ladder & Pricing Strategy",
+                "Value Proposition & Offer Architecture",
+                "Low-Ticket to High-Ticket Upsell Strategy"
+              ],
+              "price": ",000",
+              "ctaEn": "Request This Service",
+              "status": "locked",
+              "arabicStatus": "missing"
+            }
+          ],
+          "specializedIntroEn": {
+            "eyebrow": "Specialized Marketing Services",
+            "headline": "Specialized Solutions. Built for Conversion & Growth.",
+            "body": "From high-converting sales copy and strategic funnels to performance-driven advertising, I develop specialized marketing solutions that connect your offers with the right audiences and turn opportunities into measurable business growth."
+          }
+        },
+        {
+          "order": 11,
+          "id": "home.contact",
+          "title": "Contact & Conversion",
+          "active": true,
+          "source": "scope-of-work",
+          "contentEn": {
+            "eyebrow": "LET'S BUILD WHAT'S NEXT",
+            "headline": "Your Next Stage of Growth Deserves a Stronger Strategy",
+            "body": "Whether you're building a brand, entering a new market, refining your business model, or preparing for your next growth phase, let's explore how the right strategy can move your business forward"
+          },
+          "formBehavior": "Redirect to email with selected services (SOW). GHL mode configurable per latest brief.",
+          "status": "locked",
+          "formFieldsStatus": "missing",
+          "conflicts": [
+            {
+              "id": "C07",
+              "detail": "V1 CTA lead uses Starts with the Right Strategy",
+              "authoritative": "scope-of-work"
+            }
+          ],
+          "channelsCandidateFromV1": {
+            "email": "Sohaila.a.halim@gmail.com",
+            "phones": [
+              "01012537915",
+              "01060420920"
+            ],
+            "linkedin": "https://www.linkedin.com/in/sohailahalim/",
+            "status": "candidate-from-v1"
+          }
+        }
+      ]
+    },
+    "about": {
+      "id": "about",
+      "structureStatus": "proposed-from-v1-pending-website-flow",
+      "sections": [
+        {
+          "order": 1,
+          "id": "about.introduction",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 2,
+          "id": "about.experience",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 3,
+          "id": "about.credentials",
+          "source": "v1/about.html",
+          "en": "conflict-with-sow",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 4,
+          "id": "about.education",
+          "source": "v1/about.html",
+          "en": "conflict-with-sow",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 5,
+          "id": "about.professional-experience",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 6,
+          "id": "about.core-expertise",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 7,
+          "id": "about.where-we-work",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 8,
+          "id": "about.why-work-with-me",
+          "source": "v1/about.html",
+          "en": "available",
+          "ar": "pending-approval"
+        }
+      ]
+    },
+    "expertise": {
+      "id": "expertise",
+      "structureStatus": "proposed-from-v1-pending-website-flow",
+      "sections": [
+        {
+          "order": 1,
+          "id": "expertise.strategic-philosophy",
+          "source": "v1/expertise.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 2,
+          "id": "expertise.who-i-work-with",
+          "source": "v1/expertise.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 3,
+          "id": "expertise.strategic-expertise",
+          "source": "v1/expertise.html",
+          "en": "conflict-card-titles-with-sow",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 4,
+          "id": "expertise.business-impact",
+          "source": "v1/expertise.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 5,
+          "id": "expertise.specialized",
+          "source": "v1/expertise.html",
+          "en": "available",
+          "ar": "pending-approval"
+        },
+        {
+          "order": 6,
+          "id": "expertise.strategic-approach",
+          "source": "v1/expertise.html",
+          "en": "available",
+          "ar": "pending-approval"
+        }
+      ]
+    },
+    "selected-work": {
+      "id": "selected-work",
+      "structureStatus": "proposed-mapping-from-v1",
+      "candidateBlocks": [
+        {
+          "id": "selected-work.clients",
+          "from": [
+            "portfolio.html",
+            "portfolio.js"
+          ],
+          "en": "available",
+          "ar": "partial"
+        },
+        {
+          "id": "selected-work.results-tables",
+          "from": [
+            "results.html"
+          ],
+          "en": "available",
+          "ar": "n/a-metrics"
+        },
+        {
+          "id": "selected-work.results-gallery",
+          "from": [
+            "results evidence 26"
+          ],
+          "en": "images",
+          "ar": "n/a"
+        },
+        {
+          "id": "selected-work.testimonials",
+          "from": [
+            "testimonials 52"
+          ],
+          "en": "images",
+          "ar": "n/a"
+        }
+      ]
+    },
+    "insights": {
+      "id": "insights",
+      "structureStatus": "missing",
+      "contentEn": null,
+      "contentAr": null,
+      "note": "Required by sitemap; no approved content found in SOW body or V1"
+    },
+    "work-with-me": {
+      "id": "work-with-me",
+      "structureStatus": "sow-services-plus-contact",
+      "blocks": [
+        {
+          "id": "wwm.services",
+          "ref": "home.work-with-me",
+          "status": "locked"
+        },
+        {
+          "id": "wwm.contact",
+          "ref": "home.contact",
+          "status": "locked"
+        },
+        {
+          "id": "wwm.why",
+          "from": "v1 about/home why",
+          "status": "candidate-from-v1"
+        }
+      ]
+    }
+  },
+  "brand": {
+    "colors": {
+      "fuchsia": "#ED0C65",
+      "lime": "#B5D334",
+      "blush": "#FBEFF3",
+      "white": "#FFFFFF",
+      "charcoal": "#202020"
+    },
+    "personality": [
+      "Strategic",
+      "Confident",
+      "Energetic",
+      "Growth-focused",
+      "Modern",
+      "Professional",
+      "Creative",
+      "Premium"
+    ]
+  },
+  "missing": [
+    "website-flow-document",
+    "brand-guidelines-pdf",
+    "content-en-md-body",
+    "content-ar-md-body",
+    "insights-content",
+    "form-field-schema",
+    "official-font-files",
+    "icon-pack",
+    "individual-cert-badges",
+    "design-references",
+    "arabic-approval",
+    "v2-nav-arabic-labels"
+  ],
+  "conflicts": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ]
+}
