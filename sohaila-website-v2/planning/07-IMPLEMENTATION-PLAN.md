@@ -1,6 +1,6 @@
 # 07 — Implementation Plan
 
-**Updated:** Phase 03.1 — Independent Prototype Refinement complete; awaiting Phase 04 selection  
+**Updated:** Phase 03.2 — Complete Creative Redesign delivered in `redesign-concepts/`; awaiting visual approval  
 **Rule:** Do not select a single design direction before three homepage concepts are visually reviewed.  
 **Rule:** Every homepage concept must consider EN / AR / Light / Dark / Desktop / Tablet / Mobile from the start.  
 **Rule:** No remaining production pages until Phase 04 design selection.
@@ -65,7 +65,16 @@ Requirements for **each** concept:
 - Comparison dashboard with real screenshots, 108-combo responsive matrix, regenerated evidence  
 - Reports: `15-PROTOTYPE-REFINEMENT-REPORT.md`, updated `13`/`14`, `ARABIC-TRANSLATION-INVENTORY.md`  
 - **Status:** Complete  
-- **Gate:** Phase 04 visual selection (do not start remaining production pages)
+- **Gate:** superseded by Phase 03.2 redesign for visual selection
+
+### Phase 03.2 — Complete Creative Redesign
+
+- New art-directed concepts in `redesign-concepts/` (rejected Phase 03 prototypes preserved under `concepts/`)
+- A Creative Graphic Editorial · B Kinetic Brand Experience · C Contemporary Strategic Luxury
+- Lime-forward Light Mode, plum Dark Mode, scroll-scrub motion, new comparison dashboard
+- Evidence: `reviews/redesign-screenshots/`, reports `16` + `17`
+- **Status:** Complete for visual approval gate  
+- **Gate:** Owner visual selection (do not start remaining production pages)
 
 ---
 

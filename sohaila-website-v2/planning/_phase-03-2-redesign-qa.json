@@ -1,0 +1,1338 @@
+{
+  "base": "http://127.0.0.1:56107",
+  "content": [
+    {
+      "concept": "creative-graphic-editorial",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "no-section-07",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "since-2014",
+          "detail": ""
+        },
+        {
+          "check": "lime-token-used",
+          "detail": ""
+        },
+        {
+          "check": "lime-presence-heuristic",
+          "detail": "21"
+        }
+      ],
+      "failed": []
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "no-section-07",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "since-2014",
+          "detail": ""
+        },
+        {
+          "check": "lime-token-used",
+          "detail": ""
+        },
+        {
+          "check": "lime-presence-heuristic",
+          "detail": "17"
+        }
+      ],
+      "failed": []
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "no-section-07",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "since-2014",
+          "detail": ""
+        },
+        {
+          "check": "lime-token-used",
+          "detail": ""
+        },
+        {
+          "check": "lime-presence-heuristic",
+          "detail": "20"
+        }
+      ],
+      "failed": []
+    }
+  ],
+  "functional": [
+    {
+      "concept": "creative-graphic-editorial",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        }
+      ],
+      "form": {
+        "mailtoOk": true,
+        "hasDisclaimer": true
+      },
+      "scroll": {
+        "before": "0",
+        "afterWheel": "0.5663953993055556",
+        "afterUpdate": "0.5663953993055556",
+        "scrubChanged": true
+      },
+      "console": []
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        }
+      ],
+      "form": {
+        "mailtoOk": true,
+        "hasDisclaimer": true
+      },
+      "scroll": {
+        "before": "0",
+        "afterWheel": "0.45644965277777777",
+        "afterUpdate": "0.45644965277777777",
+        "scrubChanged": true
+      },
+      "console": []
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "match": true,
+          "request": true,
+          "preserved": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "match": true,
+          "request": true,
+          "preserved": true
+        }
+      ],
+      "form": {
+        "mailtoOk": true,
+        "hasDisclaimer": true
+      },
+      "scroll": {
+        "before": "0",
+        "afterWheel": "0.6512772817460317",
+        "afterUpdate": "0.6512772817460317",
+        "scrubChanged": true
+      },
+      "console": []
+    }
+  ],
+  "matrix": [
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "pass": true,
+      "overflow": false
+    }
+  ],
+  "screenshots": [
+    "reviews/redesign-screenshots/creative-graphic-editorial/en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/en-light-mobile-390.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/en-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/en-dark-mobile-390.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/ar-light-desktop-1440.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/ar-light-mobile-390.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/ar-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/ar-dark-mobile-390.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/en-light-mobile-390.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/en-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/en-dark-mobile-390.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/ar-light-desktop-1440.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/ar-light-mobile-390.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/ar-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/ar-dark-mobile-390.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/en-light-mobile-390.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/en-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/en-dark-mobile-390.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/ar-light-desktop-1440.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/ar-light-mobile-390.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/ar-dark-desktop-1440.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/ar-dark-mobile-390.png"
+  ],
+  "heroes": [
+    "reviews/redesign-screenshots/creative-graphic-editorial/hero-en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/creative-graphic-editorial/hero-en-light-mobile-390.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/hero-en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/kinetic-brand-experience/hero-en-light-mobile-390.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/hero-en-light-desktop-1440.png",
+    "reviews/redesign-screenshots/contemporary-strategic-luxury/hero-en-light-mobile-390.png"
+  ],
+  "recordings": [
+    {
+      "concept": "creative-graphic-editorial",
+      "device": "desktop",
+      "video": "reviews/redesign-screenshots/creative-graphic-editorial/recordings/scroll-desktop-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-desktop-0.png",
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-desktop-700.png",
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-desktop-1600.png"
+      ]
+    },
+    {
+      "concept": "creative-graphic-editorial",
+      "device": "mobile",
+      "video": "reviews/redesign-screenshots/creative-graphic-editorial/recordings/scroll-mobile-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-mobile-0.png",
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-mobile-700.png",
+        "reviews/redesign-screenshots/creative-graphic-editorial/scroll-frame-mobile-1600.png"
+      ]
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "device": "desktop",
+      "video": "reviews/redesign-screenshots/kinetic-brand-experience/recordings/scroll-desktop-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-desktop-0.png",
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-desktop-700.png",
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-desktop-1600.png"
+      ]
+    },
+    {
+      "concept": "kinetic-brand-experience",
+      "device": "mobile",
+      "video": "reviews/redesign-screenshots/kinetic-brand-experience/recordings/scroll-mobile-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-mobile-0.png",
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-mobile-700.png",
+        "reviews/redesign-screenshots/kinetic-brand-experience/scroll-frame-mobile-1600.png"
+      ]
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "device": "desktop",
+      "video": "reviews/redesign-screenshots/contemporary-strategic-luxury/recordings/scroll-desktop-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-desktop-0.png",
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-desktop-700.png",
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-desktop-1600.png"
+      ]
+    },
+    {
+      "concept": "contemporary-strategic-luxury",
+      "device": "mobile",
+      "video": "reviews/redesign-screenshots/contemporary-strategic-luxury/recordings/scroll-mobile-en-light.webm",
+      "frames": [
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-mobile-0.png",
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-mobile-700.png",
+        "reviews/redesign-screenshots/contemporary-strategic-luxury/scroll-frame-mobile-1600.png"
+      ]
+    }
+  ],
+  "dashboardOk": true,
+  "summary": {
+    "contentFailures": 0,
+    "matrixFailures": 0,
+    "matrixTotal": 108,
+    "ctaFailures": 0,
+    "scrollConceptsPassing": 3,
+    "screenshots": 24
+  }
+}

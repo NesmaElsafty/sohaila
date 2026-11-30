@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sohaila V2 — Creative Redesign Comparison (Dev)</title>
+  <link rel="stylesheet" href="./shared/base.css" />
+  <style>
+    .cmp { max-width: 1280px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-family: "DM Sans", sans-serif; color: #202020; }
+    .cmp h1 { font-family: "Barlow Condensed", sans-serif; font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); margin: 0 0 0.5rem; }
+    .cmp-grid { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+    @media (min-width: 980px) { .cmp-grid { grid-template-columns: repeat(3, 1fr); } }
+    .cmp-card { border: 3px solid #ed0c65; padding: 1rem; background: #fff; display: grid; gap: 0.75rem; }
+    .cmp-card:nth-child(2) { border-color: #b5d334; }
+    .cmp-card h2 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; }
+    .cmp-card p { margin: 0; color: #5c4a52; font-size: 0.92rem; }
+    .thumb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+    .thumb-grid figure { margin: 0; background: #fbeff3; overflow: hidden; border: 1px solid rgba(237,12,101,.12); }
+    .thumb-grid img { width: 100%; height: 96px; object-fit: cover; object-position: top center; display: block; background: #fff; }
+    .thumb-grid figcaption { font-size: 0.68rem; padding: 0.25rem 0.4rem; color: #5c4a52; }
+    .cmp-actions { display: grid; gap: 0.4rem; }
+    .cmp-actions a {
+      display: inline-flex; justify-content: center; align-items: center; min-height: 2.45rem;
+      text-decoration: none; font-weight: 800; background: #c70b55; color: #fff; font-size: 0.9rem;
+    }
+    .cmp-actions a.secondary { background: #b5d334; color: #202020; }
+    .state-bar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.25rem 0 0.25rem; }
+    .state-bar button {
+      border: 2px solid rgba(237,12,101,.2); background: #fff; padding: 0.35rem 0.75rem;
+      font-weight: 800; font-size: 0.78rem; cursor: pointer;
+    }
+    .state-bar button[aria-pressed="true"] { background: #ed0c65; color: #fff; border-color: transparent; }
+    .compare-strip { display: grid; gap: 0.75rem; margin-top: 1rem; }
+    @media (min-width: 900px) { .compare-strip { grid-template-columns: repeat(3, 1fr); } }
+    .compare-strip figure { margin: 0; border: 2px solid rgba(237,12,101,.14); overflow: hidden; background: #fff; }
+    .compare-strip img { width: 100%; height: 230px; object-fit: cover; object-position: top center; display: block; }
+    .compare-strip figcaption { padding: 0.5rem 0.65rem; font-size: 0.8rem; color: #5c4a52; }
+    .cmp-note { margin-top: 2rem; padding: 1rem 1.15rem; background: #fbeff3; border-inline-start: 8px solid #b5d334; font-size: .92rem; }
+    .eyebrow { font-family: "Barlow Condensed", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #ed0c65; font-weight: 800; font-size: 0.8rem; margin: 0 0 0.5rem; }
+    .meta-list { margin: 0; padding-inline-start: 1.1rem; color: #5c4a52; font-size: 0.86rem; }
+  </style>
+</head>
+<body>
+  <div class="rd-site" data-theme="light" style="min-height:100vh">
+    <div class="cmp">
+      <p class="eyebrow">Development only — Phase 03.2 creative redesign</p>
+      <h1>New Creative Redesign Concepts</h1>
+      <p>Three completely new art directions with identical locked content. Previous Phase 03 prototypes remain under <code>concepts/</code> as historical references.</p>
+
+      <div class="state-bar" role="group" aria-label="Preview state">
+        <button type="button" data-state="en-light" aria-pressed="true">EN Light</button>
+        <button type="button" data-state="en-dark" aria-pressed="false">EN Dark</button>
+        <button type="button" data-state="ar-light" aria-pressed="false">AR Light</button>
+        <button type="button" data-state="ar-dark" aria-pressed="false">AR Dark</button>
+        <button type="button" data-device="desktop" aria-pressed="true">Desktop 1440</button>
+        <button type="button" data-device="mobile" aria-pressed="false">Mobile 390</button>
+      </div>
+      <div class="compare-strip" id="compare-strip" aria-live="polite"></div>
+
+      <div class="cmp-grid">
+        <article class="cmp-card" data-concept="creative-graphic-editorial">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="" src="../reviews/redesign-screenshots/creative-graphic-editorial/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="" src="../reviews/redesign-screenshots/creative-graphic-editorial/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>A — Creative Graphic Editorial</h2>
+          <p><strong>Rationale:</strong> Asymmetric magazine composition, fuchsia/lime color blocks, slash industry index, editorial service sheets.</p>
+          <ul class="meta-list">
+            <li>Motion: sticky scrub hero with clip-path portrait + metric entrance</li>
+            <li>Lime: hero shape, active industries, expertise bands, footer</li>
+          </ul>
+          <div class="cmp-actions">
+            <a href="./creative-graphic-editorial/index.html">Full prototype</a>
+            <a class="secondary" href="../reviews/redesign-screenshots/creative-graphic-editorial/">Screenshots</a>
+          </div>
+        </article>
+
+        <article class="cmp-card" data-concept="kinetic-brand-experience">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="" src="../reviews/redesign-screenshots/kinetic-brand-experience/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="" src="../reviews/redesign-screenshots/kinetic-brand-experience/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>B — Kinetic Brand Experience</h2>
+          <p><strong>Rationale:</strong> Immersive fuchsia-led storytelling, dual-direction logo rails, stacked expertise cards, mask-driven portrait scrub.</p>
+          <ul class="meta-list">
+            <li>Motion: deep sticky scrub + card stacking + dual marquees</li>
+            <li>Lime: shapes, metric frame, about frame, market chips</li>
+          </ul>
+          <div class="cmp-actions">
+            <a href="./kinetic-brand-experience/index.html">Full prototype</a>
+            <a class="secondary" href="../reviews/redesign-screenshots/kinetic-brand-experience/">Screenshots</a>
+          </div>
+        </article>
+
+        <article class="cmp-card" data-concept="contemporary-strategic-luxury">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="" src="../reviews/redesign-screenshots/contemporary-strategic-luxury/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="" src="../reviews/redesign-screenshots/contemporary-strategic-luxury/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>C — Contemporary Strategic Luxury</h2>
+          <p><strong>Rationale:</strong> Color-blocked flagship board hero, refined modular credibility, lime/fuchsia institutional framing, premium service menus.</p>
+          <ul class="meta-list">
+            <li>Motion: block-panel scrub + sequential luxury reveals</li>
+            <li>Lime: hero panel, nav active, expertise spans, price chips</li>
+          </ul>
+          <div class="cmp-actions">
+            <a href="./contemporary-strategic-luxury/index.html">Full prototype</a>
+            <a class="secondary" href="../reviews/redesign-screenshots/contemporary-strategic-luxury/">Screenshots</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="cmp-note">
+        <strong>Pending approvals (kept out of marketing UI)</strong>
+        <ul>
+          <li>Final Arabic marketing copy</li>
+          <li>Privacy Policy URL</li>
+          <li>SOW page-6 image metrics (not shown as verified)</li>
+          <li>Unresolved media-industry client associations</li>
+          <li>Government/startup Trusted By classifications still pending where unmapped</li>
+        </ul>
+        <p>Phase 03 rejected prototypes remain in <code>concepts/</code>. This dashboard does <strong>not</strong> select a winner.</p>
+        <p>Interaction reference <code>recent.design/i/bqdwuaq-payment-swipe-interaction</code> was inspected (payment swipe / glow confirm). Exact visual replication is not claimed; scroll-scrub principles from the brief were implemented instead.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const concepts = ["creative-graphic-editorial", "kinetic-brand-experience", "contemporary-strategic-luxury"];
+      const labels = {
+        "creative-graphic-editorial": "A — Creative Graphic Editorial",
+        "kinetic-brand-experience": "B — Kinetic Brand Experience",
+        "contemporary-strategic-luxury": "C — Contemporary Strategic Luxury",
+      };
+      let state = "en-light";
+      let device = "desktop";
+      function shot(c) {
+        const size = device === "desktop" ? "desktop-1440" : "mobile-390";
+        return "../reviews/redesign-screenshots/" + c + "/" + state + "-" + size + ".png";
+      }
+      function render() {
+        document.getElementById("compare-strip").innerHTML = concepts.map((c) =>
+          "<figure><img src=\"" + shot(c) + "\" alt=\"\" /><figcaption>" + labels[c] + " · " + state + " · " + device + "</figcaption></figure>"
+        ).join("");
+        document.querySelectorAll(".cmp-card").forEach((card) => {
+          const c = card.getAttribute("data-concept");
+          card.querySelector('[data-shot="desktop"]').src = "../reviews/redesign-screenshots/" + c + "/" + state + "-desktop-1440.png";
+          card.querySelector('[data-shot="mobile"]').src = "../reviews/redesign-screenshots/" + c + "/" + state + "-mobile-390.png";
+        });
+      }
+      document.querySelectorAll("[data-state]").forEach((btn) => btn.addEventListener("click", () => {
+        state = btn.getAttribute("data-state");
+        document.querySelectorAll("[data-state]").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        render();
+      }));
+      document.querySelectorAll("[data-device]").forEach((btn) => btn.addEventListener("click", () => {
+        device = btn.getAttribute("data-device");
+        document.querySelectorAll("[data-device]").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        render();
+      }));
+      render();
+    })();
+  </script>
+</body>
+</html>
