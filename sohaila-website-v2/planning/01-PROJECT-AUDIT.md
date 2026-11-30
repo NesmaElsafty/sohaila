@@ -134,3 +134,18 @@ After searching V2, V1, locales, HTML, docs, and PDF:
 - No production V2 HTML/CSS/JS implementation in this phase.
 - No dependency installs.
 - V1 last-write timestamps on root HTML files remain 2026-11-20 (pre-discovery).
+
+---
+
+## 9. Phase 02 corrections log
+
+| Item | Result |
+|---|---|
+| Brand tokens / accessible CTAs / typography | Updated in `04-BRAND-DESIGN-SYSTEM.md` |
+| Contact form schema | Recovered from SOW pp.13–14; locked in `08-CONTENT-LOCK.json` |
+| Asset preparation | 189 assets verified in V2; mapping updated with relative paths |
+| GHL architecture | Corrected in `06-TECHNICAL-ARCHITECTURE.md` (self-contained snippets) |
+| Creative directions | A/B/C approved for exploration — no premature selection |
+| Implementation plan | Rephased to 00–08 in `07-IMPLEMENTATION-PLAN.md` |
+| Form schema previously “missing” | **Resolved** (EN); Arabic still missing |
+| Brand Guidelines PDF | Still missing — **non-blocking** (PNG available at `reference/brand-guidelines.png`) |

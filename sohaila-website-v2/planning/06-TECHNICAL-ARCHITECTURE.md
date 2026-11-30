@@ -1,126 +1,140 @@
 # 06 — Technical Architecture
 
+**Updated:** Phase 02  
 **Stack (locked):** HTML5 · CSS3 · Vanilla JavaScript · Native browser APIs · Lightweight SVG  
 **No:** React/Next/Vue/Angular/Svelte · Tailwind · Bootstrap · jQuery · bundlers · CMS · DB · custom backend  
-**Deploy target:** Standalone static pages + GoHighLevel-ready snippets
+**No (this stage):** CRM integration · payment · webhook · GHL form submission backends  
 
 ---
 
-## 1. Independent page architecture
+## 1. Delivery formats (mandatory)
 
-Each of the six pages is a self-contained deployable unit:
+### A. Standalone HTML pages
+Complete multi-file or self-contained static pages under V2, independently deployable with local/relative or configurable hosted assets.
 
-| Page | Proposed file | Notes |
+### B. GoHighLevel snippets (one per page)
+Each page must export **one complete self-contained snippet** containing:
+
+1. Page HTML rooted in a single `.sh-site` wrapper  
+2. **Scoped CSS inside a `<style>` element**  
+3. **Isolated Vanilla JS inside a `<script>` element**  
+
+Do **not** require manual reconstruction from separate HTML/CSS/JS files at deploy time.
+
+Shared source files may be used during development; the **final exported GHL code for each page must be independently usable**.
+
+---
+
+## 2. Independent page architecture
+
+| Page | Standalone file | GHL export |
 |---|---|---|
-| Home | `index.html` | 10 active sections |
-| About | `about.html` | |
-| Expertise | `expertise.html` | |
-| Selected Work | `selected-work.html` | |
-| Insights | `insights.html` | Content TBD |
-| Work With Me | `work-with-me.html` | Services + form |
+| Home | `index.html` | `ghl/home.snippet.html` (name TBD) |
+| About | `about.html` | one snippet |
+| Expertise | `expertise.html` | one snippet |
+| Selected Work | `selected-work.html` | one snippet |
+| Insights | `insights.html` | one snippet (content pending) |
+| Work With Me | `work-with-me.html` | one snippet |
 
 **Independence rules:**
-- No runtime references to parent V1 paths (`../assets`, `../locales`, Windows absolutes).  
-- Assets copied under V2 `assets/` or referenced via configurable hosted base URL.  
-- Shared CSS/JS may live in V2 `assets/css` + `assets/js` for standalone delivery; for GHL, inline or namespaced embeds per page.
+- No runtime `../` parent V1 paths  
+- No Windows absolute paths in production markup  
+- Assets from V2 `assets/` or `ASSET_BASE` hosted URLs  
 
 ---
 
-## 2. HTML structure
+## 3. GoHighLevel containment model
+
+```html
+<div class="sh-site" data-page="home" data-lang="en" data-theme="light" dir="ltr" lang="en">
+  <!-- all site chrome + content -->
+  <style>/* all CSS scoped under .sh-site */</style>
+  <script>(function(){ /* isolated init */ })();</script>
+</div>
+```
+
+### Hard rules
+- **One unique `.sh-site` root wrapper** per deployed snippet  
+- Scope all component styles and resets **inside** `.sh-site`  
+- Prefix all CSS classes, custom properties, and component IDs (`sh-`)  
+- **Do not modify** host page `HTML`, `BODY`, or unrelated GHL elements  
+- Language + theme attributes apply to the **website root** (`.sh-site`) in GHL mode; to `document.documentElement` in standalone mode when safe  
+- Isolated JS initialization; prevent duplicate init / duplicate listeners (guard flag e.g. `window.__SOHAILA_V2_INIT__` per root)  
+- Namespaced storage keys:  
+  - `sohaila-v2-lang`  
+  - `sohaila-v2-theme`  
+- Handle `localStorage` access failures gracefully (try/catch; in-memory fallback)  
+- Configurable production routes + hosted asset URLs via config object embedded in the snippet  
+- Actual GHL compatibility verified during Phase 07 deployment — not assumed complete now  
+
+---
+
+## 4. HTML structure (standalone)
 
 ```html
 <html lang="en" dir="ltr" data-theme="light">
-  <body class="sh-site" data-page="home">
-    <!-- skip link, header, main#main sections, footer -->
+  <body>
+    <div class="sh-site" data-page="home">
+      <!-- skip link, header, main sections, footer -->
+    </div>
   </body>
 </html>
 ```
 
-- Stable section IDs matching `08-CONTENT-LOCK.json`  
-- `data-i18n` keys for chrome; locked content nodes marked `data-content-id`  
-- Semantic landmarks; one `h1` per page  
+- Stable section IDs from `08-CONTENT-LOCK.json`  
+- `data-content-id` on locked content nodes  
+- One `h1` per page  
 
 ---
 
-## 3. CSS organization (proposed)
+## 5. CSS organization (development source)
 
 ```
 assets/css/
-  sh-tokens.css       /* colors, type, space — light/dark */
-  sh-base.css         /* reset, typography, utilities */
-  sh-layout.css       /* header, footer, grid, sections */
-  sh-components.css   /* buttons, forms, logo wall, services */
+  sh-tokens.css
+  sh-base.css
+  sh-layout.css
+  sh-components.css
+  sh-form.css
   sh-rtl.css
-  sh-theme-dark.css   /* or [data-theme=dark] blocks in tokens */
   sh-motion.css
-  sh-ghl.css          /* containment / reset vs GHL chrome */
 ```
 
-**Namespacing:** prefix `sh-` (Sohaila) on classes/IDs/custom properties to reduce GHL collisions.
+For GHL export: concatenate and nest/scope under `.sh-site` into the snippet `<style>`.
 
 ---
 
-## 4. JavaScript organization (proposed)
+## 6. JavaScript organization (development source)
 
 ```
 assets/js/
-  sh-config.js        /* ASSET_BASE, routes, form mode, GHL ids */
+  sh-config.js
   sh-i18n.js
   sh-theme.js
   sh-nav.js
   sh-counters.js
   sh-industries.js
   sh-logo-wall.js
-  sh-services.js      /* service select → form payload */
-  sh-form.js
-  sh-tabs.js / filters / lightbox / load-more (ported)
+  sh-services.js      /* Request This Service → sets single dropdown */
+  sh-form.js          /* email inquiry preparation */
+  sh-motion.js
   sh-main.js
 ```
 
-Scope via IIFE / `window.SohailaV2` namespace. No globals that clash with GHL.
+Namespace: `window.SohailaV2`. Feature modules check root element + init guards.
 
 ---
 
-## 5. GoHighLevel compatibility strategy
+## 7. Language & theme
 
 | Concern | Approach |
 |---|---|
-| CSS collisions | `sh-` namespace; optional shadow-free containment wrapper `.sh-embed` |
-| JS collisions | Single namespace; feature detect; no `$` |
-| Routing | Configurable page URLs in `sh-config.js` |
-| Assets | `ASSET_BASE` (CDN or GHL media library URL) |
-| Forms | Mode switch: `mailto` / `ghl-form-embed` / `ghl-webhook` |
-| Delivery formats | (1) full HTML pages (2) body snippets + CSS/JS bundles per page |
-| Page transitions | Disable or simplify inside GHL SPA shells |
-
-**Config values required before deploy (unknown now):**
-- `ASSET_BASE_URL`  
-- Per-page public routes  
-- GHL form/embed IDs  
-- Inquiry email address confirmation  
-- Analytics IDs (if any; out of SOW SEO scope)
-
----
-
-## 6. Language switching
-
-- Languages: `en` (LTR), `ar` (RTL)  
-- Persist: `localStorage` key proposed `sohaila-v2-lang` (do not collide with V1 `sohaila-lang` if both hosted)  
-- Set `document.documentElement.lang` + `dir`  
-- Prefer **key-based dictionaries** for V2 (avoid V1 EN-string reverse lookup fragility)  
-- Arabic layouts intentionally designed in `sh-rtl.css`
-
----
-
-## 7. Theme switching
-
-- Themes: `light` | `dark`  
-- Persist: `localStorage` key `sohaila-v2-theme`  
-- Attribute: `data-theme` on `<html>`  
-- Optional: respect `prefers-color-scheme` only as initial default if no stored preference  
-- Logo swap: dark logo on light; light logo on dark  
-
-**Note:** Conflicts with SOW exclusion — implemented per latest brief; confirm with client.
+| Languages | `en` LTR · `ar` RTL |
+| Storage | `sohaila-v2-lang` |
+| Theme | `light` \| `dark` |
+| Storage | `sohaila-v2-theme` |
+| Dictionaries | Key-based (not V1 EN reverse-lookup) |
+| Missing AR | Exploration may show EN or mark pending — never fake final copy |
 
 ---
 
@@ -128,77 +142,71 @@ Scope via IIFE / `window.SohailaV2` namespace. No globals that clash with GHL.
 
 ```js
 window.SohailaV2Config = {
-  assetBase: "", // e.g. "https://cdn.example.com/sohaila/"
-  routes: { home: "...", about: "...", /* ... */ },
-  form: { mode: "mailto", email: "Sohaila.a.halim@gmail.com", ghlFormId: null },
-  contact: { phones: ["+201012537915", "+201060420920"], linkedin: "..." }
+  assetBase: "", // hosted CDN / GHL media base
+  routes: { home: "", about: "", expertise: "", selectedWork: "", insights: "", workWithMe: "" },
+  form: {
+    mode: "mailto", // email inquiry preparation
+    email: "Sohaila.a.halim@gmail.com"
+  },
+  contact: {
+    phones: ["+201012537915", "+201060420920"],
+    linkedin: "https://www.linkedin.com/in/sohailahalim/"
+  },
+  features: {
+    pageTransition: true,      // standalone
+    pageTransitionGhl: false   // safe fallback: off / instant
+  }
 };
 ```
 
 ---
 
-## 9. Navigation configuration
+## 9. Form behavior (locked schema)
 
-V2 labels: Home, About, Expertise, Selected Work, Insights, Work With Me (+ Work With Me / Let's Talk CTA).  
-Arabic labels pending approval.  
-Active state via `data-page` comparison.
+Source: SOW pages 13–14 + Phase 02 transcription → `08-CONTENT-LOCK.json` → `form.business-inquiry`.
 
----
-
-## 10. Interaction requirements (from SOW + reusable V1)
-
-| Feature | Source | V2 plan |
-|---|---|---|
-| Animated counters | SOW + V1 `animations.js` | Reimplement lightly |
-| Interactive industries + expanders | SOW | New module |
-| Animated logo wall + categories | SOW + V1 carousel | Reimplement |
-| Geographic map | SOW + V1 image | Static/interactive hotspots TBD |
-| Service request buttons | SOW | Wire to form selection |
-| Tabs / filters / lightbox / load-more | V1 modules | Port with new selectors |
-| Accordion | V1 unused | Use for mobile industries/services |
-| Page transition logo wipe | V1 | Optional; off in GHL |
+| Rule | Detail |
+|---|---|
+| Flow | Email inquiry **preparation** (`mailto:` or equivalent client email compose) |
+| Service control | **Single-select** dropdown |
+| Request This Service | Prefills the single service dropdown + navigates to form |
+| Book a Call | Inquiry type only — **does not** confirm a booking |
+| Unauthorized | No budget/timeline/revenue/qualification; no multi-service selection; no CRM/webhook/GHL submit at this stage |
+| CTA label | `Prepare Service Request` |
+| Button styling | Accessible fuchsia tokens — **not** the mockup’s black button |
 
 ---
 
-## 11. Form behavior
+## 10. Interaction & motion requirements
 
-**SOW:** redirect to email with selected services.  
-**Brief:** GHL deployment.
-
-Proposed behavior:
-1. User selects one/many services via “Request This Service”.  
-2. Form includes selected service IDs/titles/prices in payload.  
-3. On submit:  
-   - `mailto:` mode builds body with selections, or  
-   - GHL embed/API receives same fields.  
-4. Fields (pending confirmation — pages 13–14 unreadable): name, email, phone, company, message, service multi-select, budget/timeline optional.
-
-Until schema is confirmed, do not invent production field labels beyond SOW-known service selection + standard contact basics marked as **proposed**.
-
----
-
-## 12. Accessibility
-
-- Keyboard for all interactive widgets  
-- Focus trap in lightbox/menus  
-- ARIA for expanders, tabs, dialogs  
-- Contrast AA both themes  
-- Reduced motion support  
+| Feature | Plan |
+|---|---|
+| Scroll reveal / fade-in | Yes |
+| Staggered card entrance | Yes |
+| Card hover + focus | Yes |
+| Animated counters | Yes |
+| Animated logo wall | Yes |
+| Industry category transitions | Yes |
+| Nav typography / interaction | Yes |
+| Branded loading / page transition | Yes — approved logo reveal assets; mask-based handwriting-inspired reveal; no logo redraw; no artificial delay |
+| Reduced motion | Disable non-essential motion |
+| Usability | Never depend on animation completion |
+| GHL transitions | Safe fallback (disabled or simplified) |
 
 ---
 
-## 13. Performance strategy
+## 11. Accessibility & performance
 
-- Self-contained pages; critical CSS optional later  
-- Compressed images; modern formats where GHL allows  
+- WCAG AA via design-system tokens (`#C70B55` primary buttons, `#FF82B1` dark interactive text)  
+- Keyboard support for all widgets  
 - Lazy-load below-fold images  
-- Avoid heavy animation libraries  
-- Font subsetting if self-hosted  
-- No render-blocking unused JS per page (page-level includes)
+- No heavy animation libraries  
+- Fonts: proposed families via self-host or configurable CDN  
 
 ---
 
-## 14. Delivery outputs
+## 12. What is out of scope for architecture now
 
-1. **Standalone site folder** — drop-in static hosting  
-2. **GHL pack** — per-page `embed.html` snippet + `page.css` + `page.js` + asset URL readme  
+- Implementing production HTML/CSS/JS (starts Phase 03)  
+- Unrequested CRM/webhook integrations  
+- Assuming GHL verified until Phase 07  

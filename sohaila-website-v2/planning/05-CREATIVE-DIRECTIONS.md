@@ -187,15 +187,32 @@ Closest to “premium consulting template” risk — must avoid generic SaaS tr
 
 ---
 
-## Recommendation
+## Phase 02 — Exploration approval (not final selection)
 
-**Primary recommendation: Direction A — Strategic Editorial**, with **selective Direction B brand devices** (calligraphy watermark, fuchsia blocks at conversion moments, sparse lime strokes).
+**All three directions are approved for homepage exploration:**
 
-### Reasoning
-1. Audience is high-ticket founders/CEOs — editorial restraint reads as senior strategic counsel.  
-2. Approved content is long-form and bilingual; editorial layouts protect readability in EN and AR.  
-3. Brand distinctiveness is already strong via fuchsia, calligraphy logo, and photography — Direction A showcases them without competing decoration.  
-4. Direction C remains a strong alternate if service comparison UX is prioritized after client review.  
-5. Pure Direction B is powerful for brand expression but needs tighter guardrails to avoid “creative studio” perception that can undercut high-ticket advisory positioning.
+- A — Strategic Editorial  
+- B — Creative Authority  
+- C — Executive Contemporary  
 
-**Status:** Proposed creative decision — awaiting design exploration approval before homepage prototyping.
+This approval **does not** select the final design direction.
+
+### Mandatory build rules
+- Implement **three complete, distinct homepage concepts** (Phase 03).  
+- Do **not** select Direction A (or any direction) prematurely.  
+- Do **not** build only the previously recommended direction.  
+- Do **not** create three superficial theme variations.  
+- All three must share the same locked content, assets, and **ten active homepage sections** in the same order.  
+- Concepts must differ significantly in composition, hero, typography scale, photography, section layouts, cards, navigation, graphic design, visual rhythm, service presentation, and conversion hierarchy.  
+- Each concept must be designed with **English, Arabic, Light, Dark, Desktop, Tablet, and Mobile** in mind from the beginning.  
+- Missing Arabic must not be presented as finalized.  
+
+### Design quality bar
+Trendy · bespoke · creative · professional · premium · contemporary · strategically confident · appropriate for high-ticket decision-makers.  
+Avoid generic SaaS card templates and mechanical replication of V1 layout.  
+Preserve clarity, readability, accessibility, and commercial credibility.
+
+### Prior advisory note (non-binding)
+Direction A was previously suggested as a strong high-ticket fit; that note is **advisory only** and must not bias Phase 03 delivery or Phase 04 selection.
+
+**Status:** Directions A/B/C approved for exploration → final selection after visual review (Phase 04).

@@ -1,116 +1,133 @@
 # 07 — Implementation Plan
 
-Discovery phase ends at design planning review. No production HTML/CSS/JS in this phase.
+**Updated:** Phase 02 — Discovery Corrections & Pre-Design Preparation  
+**Rule:** Do not select a single design direction before three homepage concepts are visually reviewed.  
+**Rule:** Every homepage concept must consider EN / AR / Light / Dark / Desktop / Tablet / Mobile from the start.  
+**Rule:** No production HTML/CSS/JS until Phase 03 begins.
 
 ---
 
-## Phase 0 — Discovery (COMPLETE in this pass)
+## Phase 00 — Project Preparation
 
-- Inspect V1 + SOW + brand guideline PNG  
+- Keep workspace root with V1 + V2 accessible  
+- V1 strictly read-only  
+- All writes inside `sohaila-website-v2/`  
+- Initialize reference/assets/planning structure  
+- **Status:** Complete  
+
+---
+
+## Phase 01 — Discovery & Content Audit
+
+- Inspect SOW, brand guideline PNG, V1 code/assets/docs  
 - Produce planning docs `01`–`11`  
-- Record conflicts, missing items, asset/functionality maps  
-- **Gate:** Client confirms conflicts C01–C12 priorities + supplies missing Website Flow / Insights / AR approval where possible  
+- Record conflicts, missing items, mapping  
+- **Status:** Complete  
 
 ---
 
-## Phase 1 — Design exploration
+## Phase 02 — Planning Corrections & Pre-Design Preparation *(current)*
 
-1. Select creative direction (recommended: A + selective B accents).  
-2. Produce desktop homepage wireframes for all 10 active sections.  
-3. Produce Dark + Light artboards for hero + services + contact.  
-4. Produce Arabic RTL hero sample.  
-5. Mobile homepage key screens.  
-6. **Gate:** Creative direction + homepage visual approval  
-
----
-
-## Phase 2 — Homepage prototyping
-
-1. Build standalone `index.html` prototype (EN first) inside V2 only.  
-2. Implement design tokens + section layouts.  
-3. Wire counters, industries expander, logo wall, service select stubs.  
-4. Add theme + language toggles (AR may use placeholders only where missing).  
-5. **Gate:** Homepage prototype review (content lock verification)  
+- Correct brand tokens, accessible CTAs, typography direction  
+- Recover and lock contact form schema from SOW pages 13–14  
+- Strengthen content lock with exact source text + status classes  
+- Copy/verify homepage-critical and curated assets into V2  
+- Correct GHL architecture + motion requirements  
+- Approve all three creative directions for exploration (not final selection)  
+- **Gate:** Pre-design approval → proceed to three homepage concepts  
+- **Status:** In progress / completing this pass  
 
 ---
 
-## Phase 3 — Design approval lock
+## Phase 03 — Three Complete Homepage Concepts
 
-1. Freeze visual system tokens.  
-2. Freeze component patterns (buttons, services, nav).  
-3. Confirm photography crops and logo treatments.  
+Implement **three distinct, complete homepage concepts** inside V2 only:
 
----
+| Concept | Direction |
+|---|---|
+| A | Strategic Editorial |
+| B | Creative Authority |
+| C | Executive Contemporary |
 
-## Phase 4 — Final website development
+Requirements for **each** concept:
+- Same 10 active homepage sections in the same order (§07 not restored)  
+- Same locked content + available assets  
+- Distinct composition, hero, type scale, photography, section layouts, cards, nav, graphics, rhythm, services, conversion hierarchy  
+- Designed with EN, AR, Light, Dark, Desktop, Tablet, Mobile in mind from the beginning  
+- Missing Arabic must not be presented as finalized  
+- Motion planned per design system; reduced-motion safe  
 
-1. Build remaining pages: About, Expertise, Selected Work, Insights (when content arrives), Work With Me.  
-2. Copy approved assets into V2 per `10-ASSET-MAPPING.json`.  
-3. Port/adapt reusable JS modules.  
-4. Implement form email + GHL-configurable modes.  
-
----
-
-## Phase 5 — Responsive implementation
-
-- Desktop → laptop → tablet → mobile QA for each page  
-- Touch targets, sticky nav, tables/galleries  
-
----
-
-## Phase 6 — Bilingual implementation
-
-1. Key-based EN/AR dictionaries from approved sources  
-2. RTL layout pass (not mirrored blindly)  
-3. Arabic typography QA  
-4. Persist language across pages  
+**Do not** pick a winner during build.  
+**Do not** create three superficial theme skins.  
+**Gate:** Visual review of all three concepts  
 
 ---
 
-## Phase 7 — Theme implementation
+## Phase 04 — Visual Review & Design Selection
 
-1. Light Mode compliance (no charcoal surfaces)  
-2. Dark Mode plum system  
-3. Logo/theme persistence  
-4. Contrast audit  
-
----
-
-## Phase 8 — Visual refinement
-
-- Spacing, type scale, motion polish  
-- Remove generic patterns  
-- High-ticket conversion hierarchy pass  
+- Compare A / B / C against high-ticket conversion, brand fidelity, accessibility, bilingual quality  
+- Select final direction (or approved hybrid)  
+- Freeze tokens, components, photography treatments  
+- **Gate:** Design selection approval  
 
 ---
 
-## Phase 9 — Quality assurance
+## Phase 05 — Complete Website Development
 
-- Content lock diff vs `08-CONTENT-LOCK.json`  
-- Section order verification; §07 absent  
-- Keyboard/accessibility  
-- EN/AR × Light/Dark × breakpoints matrix  
-- No parent-path dependencies  
-- Performance smoke checks  
-
----
-
-## Phase 10 — GoHighLevel delivery
-
-1. Produce standalone build  
-2. Produce per-page embed snippets  
-3. Document `sh-config.js` values  
-4. Test inside GHL preview with hosted assets  
-5. Handoff checklist  
+- Build remaining pages: About, Expertise, Selected Work, Work With Me  
+- Insights only when approved content arrives (non-blocking for other pages)  
+- Standalone pages + self-contained GHL snippets per page  
+- Form = email inquiry preparation (single-service dropdown)  
+- Language + theme persistence (`sohaila-v2-lang`, `sohaila-v2-theme`)  
+- Motion + branded logo reveal (mask-based if no stroke paths)  
 
 ---
 
-## Suggested sequence dependency
+## Phase 06 — UI/UX Refinement & QA
+
+- Content lock verification  
+- Accessibility / contrast audit  
+- EN×AR × Light×Dark × breakpoints matrix  
+- No parent-path runtime dependencies  
+- Performance + reduced-motion checks  
+- Form behavior QA (no false booking confirmation)  
+
+---
+
+## Phase 07 — GoHighLevel Deployment
+
+- Export one complete self-contained snippet per page (HTML + scoped CSS + isolated JS)  
+- Configure hosted asset URLs + routes  
+- Verify inside GHL (no host HTML/BODY mutation)  
+- Safe page-transition fallback in GHL  
+
+---
+
+## Phase 08 — Final Delivery
+
+- Standalone site folder  
+- GHL snippet pack  
+- Config readme  
+- Asset mapping + content lock verification report  
+- Handoff checklist  
+
+---
+
+## Dependency overview
 
 ```
-Discovery → Direction pick → Homepage prototype → Approval
- → Asset copy → Inner pages → i18n/theme → QA → GHL pack
+00 Prep → 01 Discovery → 02 Corrections (now)
+ → 03 Three homepage concepts
+ → 04 Selection
+ → 05 Full build → 06 QA → 07 GHL → 08 Delivery
 ```
 
-Insights page development waits on content supply.  
-Dark Mode / GHL proceed per latest brief unless client reverts to SOW exclusions.
+## Non-blocking vs blocking reminders
+
+| Item | Class |
+|---|---|
+| Missing Insights content | Blocking final Insights page only — **not** homepage exploration |
+| Missing Arabic for SOW-only strings | Non-blocking for visual exploration; blocking final bilingual production |
+| Website Flow for inner pages | Blocking precise inner-page section lock; not homepage concepts |
+| Official font files | Non-blocking (proposed fonts for exploration) |
+| Booking integration | Non-blocking; Book a Call remains a request, not a confirmation |

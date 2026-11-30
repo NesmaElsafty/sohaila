@@ -15,7 +15,9 @@
       "Homepage section 07 is removed and must not be restored.",
       "Do not rewrite locked text fields marked status=locked.",
       "status values: locked | candidate-from-v1 | missing | conflict | pending-approval"
-    ]
+    ],
+    "updatedAt": "2026-11-30",
+    "phase": "02-discovery-corrections"
   },
   "sitemap": [
     {
@@ -587,7 +589,7 @@
           },
           "formBehavior": "Redirect to email with selected services (SOW). GHL mode configurable per latest brief.",
           "status": "locked",
-          "formFieldsStatus": "missing",
+          "formFieldsStatus": "locked",
           "conflicts": [
             {
               "id": "C07",
@@ -603,7 +605,15 @@
             ],
             "linkedin": "https://www.linkedin.com/in/sohailahalim/",
             "status": "candidate-from-v1"
-          }
+          },
+          "form": {
+            "ref": "form.business-inquiry"
+          },
+          "behaviorNotes": [
+            "Email inquiry preparation flow",
+            "Single-service dropdown",
+            "No CRM/webhook/GHL form submission required at this stage"
+          ]
         }
       ]
     },
@@ -778,6 +788,11 @@
           "status": "locked"
         },
         {
+          "id": "wwm.form",
+          "ref": "form.business-inquiry",
+          "status": "locked"
+        },
+        {
           "id": "wwm.why",
           "from": "v1 about/home why",
           "status": "candidate-from-v1"
@@ -810,13 +825,13 @@
     "content-en-md-body",
     "content-ar-md-body",
     "insights-content",
-    "form-field-schema",
     "official-font-files",
     "icon-pack",
     "individual-cert-badges",
     "design-references",
     "arabic-approval",
-    "v2-nav-arabic-labels"
+    "v2-nav-arabic-labels",
+    "approved-booking-integration"
   ],
   "conflicts": [
     "C01",
@@ -831,5 +846,261 @@
     "C10",
     "C11",
     "C12"
+  ],
+  "form": {
+    "id": "form.business-inquiry",
+    "status": "locked",
+    "source": "scope-of-work.pdf pages 13-14 (visual) + Phase 02 approved transcription",
+    "visualCrossCheck": {
+      "renderedRefs": [
+        "sohaila-website-v2/reference/sow-page-13.png",
+        "sohaila-website-v2/reference/sow-page-14.png"
+      ],
+      "notes": [
+        "Transcription matches visible field labels, dropdown options, submit label, and privacy notice.",
+        "PDF visual eyebrow may use a middle-dot separator; locked text uses the approved transcription: GET IN TOUCH - BUSINESS INQUIRIES.",
+        "Mockup shows a black submit button; production must use accessible fuchsia CTA tokens while preserving label Prepare Service Request.",
+        "Service dropdown is single-select. Do not implement multi-service selection without approval.",
+        "Book a Call must not imply a confirmed booking without an approved booking integration."
+      ]
+    },
+    "behavior": {
+      "type": "email-inquiry-preparation",
+      "description": "Prepare an email inquiry with the selected inquiry type and form values. No custom backend, CRM, payment, webhook, or GHL form submission required at this stage.",
+      "serviceSelection": "single-dropdown",
+      "submitLabelEn": "Prepare Service Request",
+      "arabicStatus": "missing"
+    },
+    "introduction": {
+      "eyebrowEn": "GET IN TOUCH - BUSINESS INQUIRIES",
+      "headlineEn": "Tell Me About Your Business.",
+      "descriptionEn": "Complete the form below so I can better understand your business, your role, and how I can support your goals.",
+      "status": "locked",
+      "arabicStatus": "missing"
+    },
+    "inquiryType": {
+      "questionEn": "How would you like to get started?",
+      "status": "locked",
+      "arabicStatus": "missing",
+      "options": [
+        {
+          "id": "inquiry.request-service",
+          "labelEn": "Request a Service",
+          "descriptionEn": "Discuss a specific marketing or strategic service.",
+          "status": "locked",
+          "arabicStatus": "missing"
+        },
+        {
+          "id": "inquiry.book-call",
+          "labelEn": "Book a Call",
+          "descriptionEn": "Request a call with Dr. Sohaila.",
+          "status": "locked",
+          "arabicStatus": "missing",
+          "constraint": "Does not create a confirmed booking unless an approved booking integration exists."
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "form.group.contact",
+        "order": 1,
+        "titleEn": "Contact Information",
+        "status": "locked",
+        "arabicStatus": "missing",
+        "fields": [
+          {
+            "id": "form.fullName",
+            "labelEn": "Full Name",
+            "required": true,
+            "type": "text",
+            "status": "locked",
+            "arabicStatus": "missing"
+          },
+          {
+            "id": "form.businessEmail",
+            "labelEn": "Business Email",
+            "required": true,
+            "type": "email",
+            "status": "locked",
+            "arabicStatus": "missing"
+          },
+          {
+            "id": "form.phoneWhatsapp",
+            "labelEn": "Phone / WhatsApp",
+            "required": true,
+            "type": "tel",
+            "status": "locked",
+            "arabicStatus": "missing"
+          },
+          {
+            "id": "form.country",
+            "labelEn": "Country",
+            "required": true,
+            "type": "text",
+            "status": "locked",
+            "arabicStatus": "missing"
+          }
+        ]
+      },
+      {
+        "id": "form.group.business",
+        "order": 2,
+        "titleEn": "Business Information",
+        "status": "locked",
+        "arabicStatus": "missing",
+        "fields": [
+          {
+            "id": "form.company",
+            "labelEn": "Company / Brand / Project Name",
+            "required": true,
+            "type": "text",
+            "status": "locked",
+            "arabicStatus": "missing"
+          },
+          {
+            "id": "form.businessType",
+            "labelEn": "Business Type / Industry",
+            "required": true,
+            "type": "select",
+            "status": "locked",
+            "arabicStatus": "missing",
+            "optionsEn": [
+              "Personal Brand / Expert",
+              "High-Ticket Coaching & Consulting",
+              "E-commerce / Consumer Brand",
+              "Healthcare / Medical",
+              "Real Estate / Construction",
+              "Corporate / B2B",
+              "Digital Platform / Technology",
+              "Education / Training",
+              "Other"
+            ]
+          },
+          {
+            "id": "form.role",
+            "labelEn": "Your Role in the Business",
+            "required": true,
+            "type": "select",
+            "status": "locked",
+            "arabicStatus": "missing",
+            "optionsEn": [
+              "Founder / Business Owner",
+              "CEO / Managing Director",
+              "Marketing Director / Manager",
+              "Business Development Manager",
+              "Executive / Decision Maker",
+              "Team Member / Representative",
+              "Other"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "form.group.inquiry",
+        "order": 3,
+        "titleEn": "Your Inquiry",
+        "status": "locked",
+        "arabicStatus": "missing",
+        "fields": [
+          {
+            "id": "form.serviceInterest",
+            "labelEn": "Service You're Interested In",
+            "required": true,
+            "type": "select-single",
+            "status": "locked",
+            "arabicStatus": "missing",
+            "optionsEn": [
+              "Strategic Marketing Consultation",
+              "Brand & Marketing Strategy Development",
+              "Ongoing Marketing & Growth Partnership",
+              "Fractional Marketing Leadership",
+              "High-Ticket Sales Copywriting",
+              "High-Ticket Funnel Development",
+              "High-Ticket Advertising Campaigns",
+              "Business Brand Advertising & Growth",
+              "Product & Offer Development",
+              "Not Sure — Need Guidance"
+            ]
+          },
+          {
+            "id": "form.projectGoals",
+            "labelEn": "Tell Me About Your Project & Goals",
+            "placeholderEn": "Share your business challenges, objectives, and what you're looking to achieve...",
+            "required": true,
+            "type": "textarea",
+            "status": "locked",
+            "arabicStatus": "missing"
+          }
+        ]
+      }
+    ],
+    "submit": {
+      "id": "form.submit",
+      "labelEn": "Prepare Service Request",
+      "status": "locked",
+      "arabicStatus": "missing"
+    },
+    "privacyNotice": {
+      "id": "form.privacy",
+      "textEn": "Your information will only be used to respond to your inquiry, subject to the website's Privacy Policy.",
+      "status": "locked",
+      "arabicStatus": "missing"
+    },
+    "unauthorizedFields": [
+      "budget",
+      "timeline",
+      "qualification score",
+      "revenue",
+      "multi-service selection"
+    ]
+  },
+  "missingArabicContentIds": [
+    "nav.selected-work",
+    "nav.insights",
+    "nav.work-with-me",
+    "home.hero.cta.work-with-me",
+    "home.hero.cta.explore-work",
+    "home.hero.counter.projects",
+    "home.hero.counter.since",
+    "home.hero.counter.markets",
+    "home.credibility.*",
+    "home.trusted-by.*",
+    "home.about-me.eyebrow",
+    "home.about-me.headline",
+    "home.about-me.p1",
+    "home.about-me.p2",
+    "home.strategic-expertise.eyebrow",
+    "home.strategic-expertise.headline",
+    "exp.funnels",
+    "exp.leadership",
+    "home.business-impact.eyebrow",
+    "home.business-impact.headline",
+    "home.business-impact.body",
+    "home.industries-markets.*",
+    "home.education-credentials.*",
+    "svc.*",
+    "home.contact.eyebrow",
+    "home.contact.headline",
+    "home.contact.body",
+    "form.*",
+    "insights.*"
+  ],
+  "arabicPolicy": {
+    "v1ArabicStatus": "pending-approval",
+    "reuseRule": "Reuse V1 Arabic only where it matches the approved English source currently locked for V2.",
+    "doNotUseOutdatedV1ArabicForChangedSowContent": true,
+    "doNotInventFinalArabicMarketingCopy": true,
+    "designExplorationMayProceedWithoutFinalArabic": true
+  },
+  "statusLegend": {
+    "locked": "Approved source text for V2 — preserve exactly",
+    "candidate-from-v1": "Exists in V1; usable only if it matches approved V2 source or is explicitly approved",
+    "pending-approval": "Present but not confirmed approved (especially Arabic)",
+    "missing": "Not supplied",
+    "conflict": "Sources disagree — see conflicts list",
+    "removed": "Must not appear in production homepage"
+  },
+  "resolvedInPhase02": [
+    "form-field-schema-from-sow-pages-13-14"
   ]
 }

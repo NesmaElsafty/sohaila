@@ -96,9 +96,21 @@ Homepage results teaser from V1 is **inventory-only** (not Home §07).
 | V2 block | Source | EN | AR | Notes |
 |---|---|---|---|---|
 | 9 service cards | SOW §10 | Locked | Missing | Not in V1 |
-| Contact conversion | SOW §11 + V1 contact channels | Mixed | Draft | Form schema missing |
-| Why differentiators | V1 why cards | Yes | Draft | Candidate |
-| mailto/tel/LinkedIn | V1 | Yes | N/A | Candidate channels |
+| Contact conversion | SOW §11 + V1 contact channels | Locked + candidate channels | Draft/missing | Prefer SOW headlines |
+| Business inquiry form | SOW pp.13–14 + Phase 02 transcription | **Locked** | Missing | Single-service dropdown; email prepare flow |
+| Why differentiators | V1 why cards | Candidate | Pending approval | Candidate-from-v1 |
+| mailto/tel/LinkedIn | V1 | Candidate | N/A | Candidate channels |
+
+### Form mapping detail
+
+| Form ID | V1 equivalent | V2 status |
+|---|---|---|
+| `form.business-inquiry` | None (`formUnavailable`) | Locked from SOW visuals |
+| Inquiry type cards | None | Locked |
+| Contact / business / inquiry fields | None | Locked |
+| Service single dropdown | None (and not multi-select) | Locked |
+| `Prepare Service Request` | None | Locked |
+| Service card CTA `Request This Service` | None | Prefills single dropdown + scrolls to form |
 
 ---
 
@@ -109,8 +121,9 @@ Homepage results teaser from V1 is **inventory-only** (not Home §07).
 | Home “Selected Success Stories” preview | Homepage case studies removed | Inventory only → optional Selected Work |
 | V1 nav items Portfolio/Results/Testimonials/Contact | Sitemap replaced | Do not keep as primary nav |
 | V1 Digital Marketing expertise card title | Conflicts SOW leadership/funnels naming | Preserve text in inventory; use SOW on V2 |
-| `common.formUnavailable` note | V2 requires form | Replace with real form when schema ready |
+| `common.formUnavailable` note | Form schema now locked | Replace with locked form in production |
 | ChatGPT intermediate brand images | Not production assets | Do not ship |
+| Outdated V1 Arabic for changed SOW strings | Source text changed | Do not reuse; keep in missing-AR list |
 
 ---
 
@@ -123,7 +136,8 @@ Homepage results teaser from V1 is **inventory-only** (not Home §07).
 | Contact / Let's Talk | `contact.html` | → Work With Me |
 | Work With Me (SOW) | — | → `work-with-me.html` or `#home.work-with-me` |
 | Explore My Work (SOW) | — | → Selected Work |
-| Request This Service | — | Prefill form + scroll to contact |
+| Request This Service | — | Prefill **single** service dropdown + scroll to form |
+| Prepare Service Request | — | Build email inquiry body (no CRM/webhook at this stage) |
 
 ---
 

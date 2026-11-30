@@ -136,10 +136,12 @@ V1 functional reference for V2. Reuse reliable behavior; reimplement against new
 
 | Field | Detail |
 |---|---|
-| Source | V1: none (mailto only) |
-| SOW | Email redirect with selected services |
-| Brief | GHL |
-| Strategy | **New** `sh-services.js` + `sh-form.js` with mode switch |
+| Source | V1: none (`formUnavailable` + mailto channels) |
+| Approved schema | SOW pages 13–14 + Phase 02 transcription → `form.business-inquiry` |
+| Behavior | Email inquiry **preparation**; **single-service** dropdown; `Prepare Service Request` |
+| Book a Call | Inquiry type only — no confirmed booking without approved integration |
+| Out of scope now | CRM, payment, webhook, GHL form submission backends |
+| Strategy | **New** `sh-services.js` (prefill single select) + `sh-form.js` (mailto compose) |
 
 ### 16. Data modules
 
@@ -164,10 +166,11 @@ V1 functional reference for V2. Reuse reliable behavior; reimplement against new
 
 1. V1 i18n string matching breaks if copy changes — do not copy that pattern.  
 2. `results.js` tables unused vs HTML — pick one source of truth.  
-3. Page transitions conflict with GHL embedding.  
-4. No dark-mode tokens/assets variants for many logos.  
-5. Form field schema incomplete (SOW pages 13–14 image-only).  
-6. Arabic approval pending — feature must support locked EN while AR fills in.
+3. Page transitions conflict with GHL embedding — use safe fallback (off/simplified).  
+4. No dark-mode logo variants for client marks — use neutral containers; never CSS-invert.  
+5. Form EN schema now locked; Arabic form strings still missing. Mockup black submit → use accessible fuchsia tokens.  
+6. Logo reveal SVG is mask-based — handwriting-inspired reveal only; do not claim authentic stroke paths.  
+7. Arabic approval pending — exploration may proceed without presenting missing AR as final.
 
 ---
 
@@ -175,7 +178,7 @@ V1 functional reference for V2. Reuse reliable behavior; reimplement against new
 
 - [ ] Namespaced CSS/JS  
 - [ ] Configurable `ASSET_BASE`  
-- [ ] Form mode: mailto | ghl-embed  
+- [ ] Form mode: mailto email-inquiry preparation (no CRM/webhook required at this stage)  
 - [ ] Disable full-page transitions in embed mode  
 - [ ] Per-page snippet builds  
 - [ ] No dependency on multi-file relative nav assumptions without config  

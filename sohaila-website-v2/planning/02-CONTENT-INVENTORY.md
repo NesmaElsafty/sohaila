@@ -190,9 +190,79 @@ SOW §06: About, Expertise, Selected Work, Insights, Work With Me — “detaile
 
 | Block | Source | Status |
 |---|---|---|
-| Service cards (9) | SOW §10 | EN complete; AR missing |
-| Contact/conversion | SOW §11 + V1 contact | EN complete; form fields incomplete |
-| Why Work With Me differentiators | V1 about/home | Available as mapping candidate |
+| Service cards (9) | SOW §10 | **Locked** EN; AR missing |
+| Contact/conversion | SOW §11 + V1 channels | **Locked** EN headlines; AR missing/pending |
+| Business inquiry form | SOW pp.13–14 + Phase 02 transcription | **Locked** EN schema |
+| Why Work With Me differentiators | V1 about/home | Candidate-from-V1 |
+
+---
+
+## Contact form schema (locked)
+
+**Source:** SOW PDF pages 13–14 (visual cross-check via `reference/sow-page-13.png`, `sow-page-14.png`) + Phase 02 transcription.  
+**Behavior:** Email inquiry preparation · **single-service** dropdown · no CRM/webhook/GHL submit at this stage · Book a Call does **not** confirm a booking.  
+**Full machine lock:** `08-CONTENT-LOCK.json` → `form.business-inquiry`.
+
+### Introduction (exact)
+
+- Eyebrow: `GET IN TOUCH - BUSINESS INQUIRIES`
+- Headline: `Tell Me About Your Business.`
+- Description: `Complete the form below so I can better understand your business, your role, and how I can support your goals.`
+
+### Inquiry type (exact)
+
+Question: `How would you like to get started?`
+
+1. `Request a Service` — `Discuss a specific marketing or strategic service.`  
+2. `Book a Call` — `Request a call with Dr. Sohaila.`
+
+### Group 01 — Contact Information (required)
+
+- Full Name  
+- Business Email  
+- Phone / WhatsApp  
+- Country  
+
+### Group 02 — Business Information (required)
+
+- Company / Brand / Project Name  
+- Business Type / Industry options (exact): Personal Brand / Expert · High-Ticket Coaching & Consulting · E-commerce / Consumer Brand · Healthcare / Medical · Real Estate / Construction · Corporate / B2B · Digital Platform / Technology · Education / Training · Other  
+- Your Role in the Business options (exact): Founder / Business Owner · CEO / Managing Director · Marketing Director / Manager · Business Development Manager · Executive / Decision Maker · Team Member / Representative · Other  
+
+### Group 03 — Your Inquiry
+
+Service You're Interested In (single-select, exact):
+
+1. Strategic Marketing Consultation  
+2. Brand & Marketing Strategy Development  
+3. Ongoing Marketing & Growth Partnership  
+4. Fractional Marketing Leadership  
+5. High-Ticket Sales Copywriting  
+6. High-Ticket Funnel Development  
+7. High-Ticket Advertising Campaigns  
+8. Business Brand Advertising & Growth  
+9. Product & Offer Development  
+10. Not Sure — Need Guidance  
+
+- Textarea label: `Tell Me About Your Project & Goals`  
+- Placeholder: `Share your business challenges, objectives, and what you're looking to achieve...`  
+- Submit: `Prepare Service Request`  
+- Privacy: `Your information will only be used to respond to your inquiry, subject to the website's Privacy Policy.`
+
+**Unauthorized (do not add):** budget, timeline, qualification score, revenue, multi-service selection.
+
+**Arabic:** all form strings `missing` — listed under `missingArabicContentIds` in content lock.
+
+### Status classification legend
+
+| Status | Meaning |
+|---|---|
+| Locked | Approved V2 source — preserve exactly |
+| Existing V1 / candidate-from-v1 | Available in V1; use only if matches approved V2 or explicitly approved |
+| Pending approval | Present (esp. Arabic) but not confirmed |
+| Missing | Not supplied |
+| Conflict | Sources disagree |
+| Removed | Homepage §07 — do not restore |
 
 ---
 
@@ -238,10 +308,11 @@ See `01-PROJECT-AUDIT.md` C03–C11. Highest impact: expertise naming, credentia
 
 ## Missing content checklist
 
-- [ ] Insights entire page  
-- [ ] Arabic for SOW services/prices/inclusions  
+- [x] Contact form field labels / dropdown options — **resolved Phase 02 (EN locked)**  
+- [ ] Insights entire page — **blocking Insights production only; not homepage exploration**  
+- [ ] Arabic for SOW services/prices/inclusions/form — see `08-CONTENT-LOCK.json` `missingArabicContentIds`  
 - [ ] Arabic for SOW home section headlines that differ from V1  
-- [ ] Contact form field labels / dropdown options  
 - [ ] Website Flow internal page section lock  
 - [ ] Confirmed Arabic approval for V1 `page-content.js` body  
 - [ ] Uncertain client display names (10)  
+- [ ] Approved booking integration (optional; Book a Call remains a request)  

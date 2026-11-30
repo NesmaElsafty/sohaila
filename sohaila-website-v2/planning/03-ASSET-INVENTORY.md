@@ -1,25 +1,43 @@
 # 03 — Asset Inventory
 
-**V1 source root:** `D:/Projects/Sohaila/assets/`  
-**Proposed V2 root:** `D:/Projects/Sohaila/sohaila-website-v2/assets/`  
-**Machine map:** `planning/10-ASSET-MAPPING.json` (200 entries)  
-**Rule:** Copy into V2 before production use; no runtime `../` parent paths.
+**V1 source root (read-only):** `assets/` under workspace root  
+**V2 asset root:** `sohaila-website-v2/assets/`  
+**Machine map:** `planning/10-ASSET-MAPPING.json` (paths are **repository-relative**)  
+**Phase 02:** Homepage-critical + curated later-page assets **copied and verified** in V2  
+**Rule:** No runtime `../` parent paths; no CSS invert on client logos — use neutral containers in Dark Mode
+
+---
+
+## Phase 02 preparation summary
+
+| Metric | Count |
+|---|---|
+| Mapping entries | 200 |
+| Verified in V2 | **189** |
+| Missing | 7 |
+| Duplicates skipped | 4 |
+| Copy errors | 0 |
+
+### Status legend (mapping)
+
+`available-in-v1` · `copied-into-v2` · `verified-in-v2` · `missing` · `duplicate` · `pending-approval`
 
 ---
 
 ## Summary
 
-| Category | Available in V1 | Proposed V2 folder | Notes |
+| Category | V1 | V2 folder | Phase 02 status |
 |---|---|---|---|
-| Brand logos | 6 primary (+ duplicates) | `assets/logos/` | Light/dark + reveal PNG/SVG |
-| Brand guidelines | PNG only | `reference/` (not PDF) | PDF missing |
-| Photography | Hero, about, contact, map, why | `assets/photography/` | Multiple portrait variants |
-| Client logos | 78 | `assets/client-logos/` | 7 sectors; some uncertain names |
-| Certifications | 1 collage | `assets/certifications/` | Individual badges missing |
-| Case studies / evidence | 26 results + 52 testimonials + expertise art | `assets/case-studies/` | |
-| Fonts | Google Fonts only | `assets/fonts/` | **Empty / missing files** |
+| Brand logos | 6 primary | `assets/logos/` | **Verified in V2** (6) |
+| Brand guidelines PNG | Yes | `reference/brand-guidelines.png` | **Verified** — PDF missing non-blocking |
+| Photography | Hero/about/contact/map/why | `assets/photography/` | **Verified** (10) |
+| Client logos | 78 | `assets/client-logos/` | **Verified** (78) |
+| Certifications | Collage | `assets/certifications/` | Collage verified; individual badges **missing** |
+| Case studies / evidence / icons | Results 26 + testimonials 52 + expertise/philosophy/approach | `assets/case-studies/` | **Verified** (93) |
+| Fonts | Google only | `assets/fonts/` | **Empty / missing files** |
 | Icons / favicon | None | `assets/icons/` | **Missing** |
 | Design references | None | `reference/design-references/` | **Empty** |
+| SOW form page renders | — | `reference/sow-page-13.png`, `sow-page-14.png` | Added for schema cross-check |
 
 ---
 
