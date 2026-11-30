@@ -1,7 +1,7 @@
-/* Auto-generated from planning/08-CONTENT-LOCK.json — do not hand-edit prices */
+/* Auto-generated from planning/08-CONTENT-LOCK.json — Phase 03.1 */
 window.SohailaContent = {
   "meta": {
-    "phase": "03",
+    "phase": "03.1",
     "sectionCountActive": 10,
     "removedSection": "home.selected-case-studies",
     "arabicPolicy": {
@@ -91,8 +91,10 @@ window.SohailaContent = {
     "taglineEn": "Building Brands. Shaping Strategies. Driving Growth.",
     "logoLight": "../../assets/logos/logo-light.png",
     "logoDark": "../../assets/logos/logo-dark.png",
-    "logoRevealLight": "../../assets/logos/sohaila_logo_reveal_light.svg",
-    "logoRevealFuchsia": "../../assets/logos/sohaila_logo_reveal_fuchsia.svg",
+    "logoRevealLightSvg": "../../assets/logos/sohaila_logo_reveal_light.svg",
+    "logoRevealFuchsiaSvg": "../../assets/logos/sohaila_logo_reveal_fuchsia.svg",
+    "logoRevealLightPng": "../../assets/logos/logo-reveal-light.png",
+    "logoRevealFuchsiaPng": "../../assets/logos/logo-reveal-fuchsia.png",
     "heroPhoto": "../../assets/photography/hero/sohaila-hero.png",
     "aboutPhoto": "../../assets/photography/about/sohaila-about-spread.jpg",
     "contactPhoto": "../../assets/photography/contact/sohaila-contact.png",
@@ -128,30 +130,36 @@ window.SohailaContent = {
         "id": "home.hero.counter.years",
         "value": 12,
         "suffix": "+",
-        "labelEn": "Years of Experience"
+        "labelEn": "Years of Experience",
+        "animate": true
       },
       {
         "id": "home.hero.counter.projects",
         "value": 600,
         "suffix": "+",
-        "labelEn": "Projects & Engagements"
+        "labelEn": "Projects & Engagements",
+        "animate": true
       },
       {
         "id": "home.hero.counter.since",
         "value": 2014,
         "suffix": "",
         "labelEn": "Working Since",
-        "display": "value-then-label-once"
+        "animate": false
       },
       {
         "id": "home.hero.counter.markets",
         "value": 6,
         "suffix": "+",
-        "labelEn": "Regional Markets"
+        "labelEn": "Regional Markets",
+        "animate": true
       }
     ]
   },
   "credibility": {
+    "eyebrowEn": null,
+    "headlineEn": null,
+    "useApprovedStructureOnly": true,
     "industries": [
       {
         "id": "ind.high-ticket",
@@ -161,7 +169,41 @@ window.SohailaContent = {
           "Consultants",
           "Training",
           "Personal Brands"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/personal/aya-mamdouh.png",
+            "name": "Aya Mamdouh",
+            "rel": "personal/aya-mamdouh.png"
+          },
+          {
+            "src": "../../assets/client-logos/personal/noha-el-batrawi.png",
+            "name": "Noha El Batrawi",
+            "rel": "personal/noha-el-batrawi.png"
+          },
+          {
+            "src": "../../assets/client-logos/personal/randa-azar.png",
+            "name": "Randa Azar",
+            "rel": "personal/randa-azar.png"
+          },
+          {
+            "src": "../../assets/client-logos/personal/eleonora-attar.png",
+            "name": "Eleonora Attar",
+            "rel": "personal/eleonora-attar.png"
+          },
+          {
+            "src": "../../assets/client-logos/personal/rajaeibahaj.png",
+            "name": "Rajaeibahaj",
+            "rel": "personal/rajaeibahaj.png"
+          },
+          {
+            "src": "../../assets/client-logos/personal/luciana-habib.png",
+            "name": "Luciana Habib",
+            "rel": "personal/luciana-habib.png"
+          }
+        ],
+        "mappingRationale": "V1 personal brands / high-ticket coaches & experts",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.healthcare",
@@ -170,7 +212,36 @@ window.SohailaContent = {
           "Hospitals",
           "Clinics",
           "Healthcare Products"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/healthcare/almehwar-hospital.png",
+            "name": "Almehwar Hospital",
+            "rel": "healthcare/almehwar-hospital.png"
+          },
+          {
+            "src": "../../assets/client-logos/healthcare/el-nada-hospital.png",
+            "name": "El Nada Hospital",
+            "rel": "healthcare/el-nada-hospital.png"
+          },
+          {
+            "src": "../../assets/client-logos/healthcare/qaitbay-hospital.png",
+            "name": "Qaitbay Hospital",
+            "rel": "healthcare/qaitbay-hospital.png"
+          },
+          {
+            "src": "../../assets/client-logos/healthcare/rofayda-hospital.png",
+            "name": "Rofayda Hospital",
+            "rel": "healthcare/rofayda-hospital.png"
+          },
+          {
+            "src": "../../assets/client-logos/healthcare/my-child-center.png",
+            "name": "My Child Center",
+            "rel": "healthcare/my-child-center.png"
+          }
+        ],
+        "mappingRationale": "V1 healthcare institutions folder",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.real-estate",
@@ -180,7 +251,41 @@ window.SohailaContent = {
           "Construction",
           "Architecture",
           "Interior Design"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/real-estate/vento.png",
+            "name": "Vento",
+            "rel": "real-estate/vento.png"
+          },
+          {
+            "src": "../../assets/client-logos/real-estate/hs-real-estate.png",
+            "name": "Hs Real Estate",
+            "rel": "real-estate/hs-real-estate.png"
+          },
+          {
+            "src": "../../assets/client-logos/real-estate/masters.png",
+            "name": "Masters",
+            "rel": "real-estate/masters.png"
+          },
+          {
+            "src": "../../assets/client-logos/real-estate/kayan.png",
+            "name": "Kayan",
+            "rel": "real-estate/kayan.png"
+          },
+          {
+            "src": "../../assets/client-logos/real-estate/marseille-group.png",
+            "name": "Marseille Group",
+            "rel": "real-estate/marseille-group.png"
+          },
+          {
+            "src": "../../assets/client-logos/real-estate/maven.png",
+            "name": "Maven",
+            "rel": "real-estate/maven.png"
+          }
+        ],
+        "mappingRationale": "V1 real-estate folder",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.retail",
@@ -190,7 +295,41 @@ window.SohailaContent = {
           "Beauty",
           "Skincare",
           "E-commerce"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/care-beauty/avene.png",
+            "name": "Avene",
+            "rel": "care-beauty/avene.png"
+          },
+          {
+            "src": "../../assets/client-logos/care-beauty/bioderma.png",
+            "name": "Bioderma",
+            "rel": "care-beauty/bioderma.png"
+          },
+          {
+            "src": "../../assets/client-logos/care-beauty/vabilla.png",
+            "name": "Vabilla",
+            "rel": "care-beauty/vabilla.png"
+          },
+          {
+            "src": "../../assets/client-logos/care-beauty/alejon.png",
+            "name": "Alejon",
+            "rel": "care-beauty/alejon.png"
+          },
+          {
+            "src": "../../assets/client-logos/care-beauty/nutrascience.png",
+            "name": "Nutrascience",
+            "rel": "care-beauty/nutrascience.png"
+          },
+          {
+            "src": "../../assets/client-logos/care-beauty/myvi.png",
+            "name": "Myvi",
+            "rel": "care-beauty/myvi.png"
+          }
+        ],
+        "mappingRationale": "V1 care-beauty / consumer brands",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.corporate",
@@ -199,7 +338,31 @@ window.SohailaContent = {
           "Manufacturing",
           "Professional Services",
           "Industrial Businesses"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/corporate/kelloggs.png",
+            "name": "Kelloggs",
+            "rel": "corporate/kelloggs.png"
+          },
+          {
+            "src": "../../assets/client-logos/corporate/lexus.png",
+            "name": "Lexus",
+            "rel": "corporate/lexus.png"
+          },
+          {
+            "src": "../../assets/client-logos/corporate/talabat.png",
+            "name": "Talabat",
+            "rel": "corporate/talabat.png"
+          },
+          {
+            "src": "../../assets/client-logos/corporate/wuuzz.png",
+            "name": "Wuuzz",
+            "rel": "corporate/wuuzz.png"
+          }
+        ],
+        "mappingRationale": "V1 corporate brands",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.digital",
@@ -208,7 +371,26 @@ window.SohailaContent = {
           "Apps",
           "Marketplaces",
           "Technology"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/startups/mzad-arab.png",
+            "name": "Mzad Arab",
+            "rel": "startups/mzad-arab.png"
+          },
+          {
+            "src": "../../assets/client-logos/startups/arab-downtown.png",
+            "name": "Arab Downtown",
+            "rel": "startups/arab-downtown.png"
+          },
+          {
+            "src": "../../assets/client-logos/startups/wingoo.png",
+            "name": "Wingoo",
+            "rel": "startups/wingoo.png"
+          }
+        ],
+        "mappingRationale": "Verified marketplace/digital-platform startups only",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.government",
@@ -216,7 +398,16 @@ window.SohailaContent = {
         "subEn": [
           "Institutional Projects",
           "Digital Services"
-        ]
+        ],
+        "clientExamples": [
+          {
+            "src": "../../assets/client-logos/government/sada-al-wadi.png",
+            "name": "Sada Al Wadi",
+            "rel": "government/sada-al-wadi.png"
+          }
+        ],
+        "mappingRationale": "Only confirmed-named government/digital entity logo",
+        "mappingStatus": "verified"
       },
       {
         "id": "ind.media",
@@ -225,8 +416,14 @@ window.SohailaContent = {
           "Marketing Agencies",
           "Media",
           "Creative Services"
-        ]
+        ],
+        "clientExamples": [],
+        "mappingRationale": "No dedicated verified media/creative client folder mapping in V1 without inventing associations",
+        "mappingStatus": "unresolved"
       }
+    ],
+    "unresolvedIndustryMappings": [
+      "ind.media"
     ]
   },
   "trustedBy": {
@@ -241,6 +438,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/alejon.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/alejon.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Alejon"
@@ -248,6 +446,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/avene.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/avene.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Avene"
@@ -255,6 +454,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/bioderma.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/bioderma.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Bioderma"
@@ -262,6 +462,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/dear-skin-care.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/dear-skin-care.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Dear Skin Care"
@@ -269,6 +470,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/kitti-mom-kids.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/kitti-mom-kids.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Kitti Mom Kids"
@@ -276,6 +478,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/kitti.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/kitti.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Kitti"
@@ -283,6 +486,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/myvi.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/myvi.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Myvi"
@@ -290,6 +494,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/now-egypt.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/now-egypt.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Now Egypt"
@@ -297,6 +502,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/nutrascience.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/nutrascience.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Nutrascience"
@@ -304,6 +510,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/ts-beauty-shop.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/ts-beauty-shop.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Ts Beauty Shop"
@@ -311,6 +518,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/care-beauty/vabilla.png",
         "sector": "care-beauty",
+        "rel": "care-beauty/vabilla.png",
         "trustedByCategory": "Consumer Brands",
         "classificationStatus": "mapped",
         "name": "Vabilla"
@@ -318,6 +526,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/corporate/kelloggs.png",
         "sector": "corporate",
+        "rel": "corporate/kelloggs.png",
         "trustedByCategory": "Corporate Brands",
         "classificationStatus": "mapped",
         "name": "Kelloggs"
@@ -325,6 +534,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/corporate/lexus.png",
         "sector": "corporate",
+        "rel": "corporate/lexus.png",
         "trustedByCategory": "Corporate Brands",
         "classificationStatus": "mapped",
         "name": "Lexus"
@@ -332,6 +542,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/corporate/talabat.png",
         "sector": "corporate",
+        "rel": "corporate/talabat.png",
         "trustedByCategory": "Corporate Brands",
         "classificationStatus": "mapped",
         "name": "Talabat"
@@ -339,6 +550,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/corporate/wuuzz.png",
         "sector": "corporate",
+        "rel": "corporate/wuuzz.png",
         "trustedByCategory": "Corporate Brands",
         "classificationStatus": "mapped",
         "name": "Wuuzz"
@@ -346,6 +558,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/government-01.png",
         "sector": "government",
+        "rel": "government/government-01.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Government 01"
@@ -353,6 +566,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/government-02.png",
         "sector": "government",
+        "rel": "government/government-02.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Government 02"
@@ -360,6 +574,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/government-03.png",
         "sector": "government",
+        "rel": "government/government-03.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Government 03"
@@ -367,6 +582,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/government-04.png",
         "sector": "government",
+        "rel": "government/government-04.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Government 04"
@@ -374,6 +590,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/government-06.png",
         "sector": "government",
+        "rel": "government/government-06.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Government 06"
@@ -381,6 +598,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/government/sada-al-wadi.png",
         "sector": "government",
+        "rel": "government/sada-al-wadi.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Sada Al Wadi"
@@ -388,6 +606,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/almehwar-hospital.png",
         "sector": "healthcare",
+        "rel": "healthcare/almehwar-hospital.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "Almehwar Hospital"
@@ -395,6 +614,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/el-nada-hospital.png",
         "sector": "healthcare",
+        "rel": "healthcare/el-nada-hospital.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "El Nada Hospital"
@@ -402,6 +622,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/healthcare-01.png",
         "sector": "healthcare",
+        "rel": "healthcare/healthcare-01.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "Healthcare 01"
@@ -409,6 +630,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/healthcare-07.png",
         "sector": "healthcare",
+        "rel": "healthcare/healthcare-07.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "Healthcare 07"
@@ -416,6 +638,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/my-child-center.png",
         "sector": "healthcare",
+        "rel": "healthcare/my-child-center.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "My Child Center"
@@ -423,6 +646,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/qaitbay-hospital.png",
         "sector": "healthcare",
+        "rel": "healthcare/qaitbay-hospital.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "Qaitbay Hospital"
@@ -430,6 +654,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/healthcare/rofayda-hospital.png",
         "sector": "healthcare",
+        "rel": "healthcare/rofayda-hospital.png",
         "trustedByCategory": "Healthcare",
         "classificationStatus": "mapped",
         "name": "Rofayda Hospital"
@@ -437,6 +662,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/ahmed-darwish.png",
         "sector": "personal",
+        "rel": "personal/ahmed-darwish.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Ahmed Darwish"
@@ -444,6 +670,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/aya-mamdouh.png",
         "sector": "personal",
+        "rel": "personal/aya-mamdouh.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Aya Mamdouh"
@@ -451,6 +678,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-abdallah-shaheer.png",
         "sector": "personal",
+        "rel": "personal/dr-abdallah-shaheer.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Abdallah Shaheer"
@@ -458,6 +686,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-islam-mohamed.png",
         "sector": "personal",
+        "rel": "personal/dr-islam-mohamed.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Islam Mohamed"
@@ -465,6 +694,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-karim-sayed.png",
         "sector": "personal",
+        "rel": "personal/dr-karim-sayed.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Karim Sayed"
@@ -472,6 +702,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-mahmoud-sayed.png",
         "sector": "personal",
+        "rel": "personal/dr-mahmoud-sayed.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Mahmoud Sayed"
@@ -479,6 +710,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-nour.png",
         "sector": "personal",
+        "rel": "personal/dr-nour.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Nour"
@@ -486,6 +718,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-rami-nakhla.png",
         "sector": "personal",
+        "rel": "personal/dr-rami-nakhla.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Rami Nakhla"
@@ -493,6 +726,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/dr-ramy-saeed.png",
         "sector": "personal",
+        "rel": "personal/dr-ramy-saeed.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Dr Ramy Saeed"
@@ -500,6 +734,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/eleonora-attar.png",
         "sector": "personal",
+        "rel": "personal/eleonora-attar.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Eleonora Attar"
@@ -507,6 +742,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/ghizlan-guenez.png",
         "sector": "personal",
+        "rel": "personal/ghizlan-guenez.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Ghizlan Guenez"
@@ -514,6 +750,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/lina-bayazid.png",
         "sector": "personal",
+        "rel": "personal/lina-bayazid.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Lina Bayazid"
@@ -521,6 +758,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/luciana-habib.png",
         "sector": "personal",
+        "rel": "personal/luciana-habib.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Luciana Habib"
@@ -528,6 +766,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/mohamed-abouelregal.png",
         "sector": "personal",
+        "rel": "personal/mohamed-abouelregal.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Mohamed Abouelregal"
@@ -535,6 +774,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/mohamed-roshdy.png",
         "sector": "personal",
+        "rel": "personal/mohamed-roshdy.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Mohamed Roshdy"
@@ -542,6 +782,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/nilly-shams.png",
         "sector": "personal",
+        "rel": "personal/nilly-shams.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Nilly Shams"
@@ -549,6 +790,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/noha-el-batrawi.png",
         "sector": "personal",
+        "rel": "personal/noha-el-batrawi.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Noha El Batrawi"
@@ -556,6 +798,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/rajaeibahaj.png",
         "sector": "personal",
+        "rel": "personal/rajaeibahaj.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Rajaeibahaj"
@@ -563,6 +806,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/randa-azar.png",
         "sector": "personal",
+        "rel": "personal/randa-azar.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Randa Azar"
@@ -570,6 +814,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/sewar-amer.png",
         "sector": "personal",
+        "rel": "personal/sewar-amer.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Sewar Amer"
@@ -577,6 +822,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/sherif-helal.png",
         "sector": "personal",
+        "rel": "personal/sherif-helal.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Sherif Helal"
@@ -584,6 +830,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/sole-fine-works.png",
         "sector": "personal",
+        "rel": "personal/sole-fine-works.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Sole Fine Works"
@@ -591,6 +838,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/personal/yamankunbargi25.png",
         "sector": "personal",
+        "rel": "personal/yamankunbargi25.png",
         "trustedByCategory": "High-Ticket Businesses",
         "classificationStatus": "mapped",
         "name": "Yamankunbargi25"
@@ -598,6 +846,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/creative-interiors.png",
         "sector": "real-estate",
+        "rel": "real-estate/creative-interiors.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Creative Interiors"
@@ -605,6 +854,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/d-logo.png",
         "sector": "real-estate",
+        "rel": "real-estate/d-logo.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "D Logo"
@@ -612,6 +862,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/hs-real-estate.png",
         "sector": "real-estate",
+        "rel": "real-estate/hs-real-estate.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Hs Real Estate"
@@ -619,6 +870,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/kayan.png",
         "sector": "real-estate",
+        "rel": "real-estate/kayan.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Kayan"
@@ -626,6 +878,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/marseille-group.png",
         "sector": "real-estate",
+        "rel": "real-estate/marseille-group.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Marseille Group"
@@ -633,6 +886,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/masters.png",
         "sector": "real-estate",
+        "rel": "real-estate/masters.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Masters"
@@ -640,6 +894,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/maven.png",
         "sector": "real-estate",
+        "rel": "real-estate/maven.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Maven"
@@ -647,6 +902,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/seredo.png",
         "sector": "real-estate",
+        "rel": "real-estate/seredo.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Seredo"
@@ -654,6 +910,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/sole-fine-works.png",
         "sector": "real-estate",
+        "rel": "real-estate/sole-fine-works.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Sole Fine Works"
@@ -661,6 +918,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/real-estate/vento.png",
         "sector": "real-estate",
+        "rel": "real-estate/vento.png",
         "trustedByCategory": "Real Estate",
         "classificationStatus": "mapped",
         "name": "Vento"
@@ -668,6 +926,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/al-malakiya.png",
         "sector": "startups",
+        "rel": "startups/al-malakiya.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Al Malakiya"
@@ -675,6 +934,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/arab-downtown.png",
         "sector": "startups",
+        "rel": "startups/arab-downtown.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Arab Downtown"
@@ -682,6 +942,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/dinamo.png",
         "sector": "startups",
+        "rel": "startups/dinamo.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Dinamo"
@@ -689,6 +950,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/fahim.png",
         "sector": "startups",
+        "rel": "startups/fahim.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Fahim"
@@ -696,6 +958,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/first-rider.png",
         "sector": "startups",
+        "rel": "startups/first-rider.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "First Rider"
@@ -703,6 +966,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/first-vet.png",
         "sector": "startups",
+        "rel": "startups/first-vet.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "First Vet"
@@ -710,6 +974,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/mzad-arab.png",
         "sector": "startups",
+        "rel": "startups/mzad-arab.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Mzad Arab"
@@ -717,6 +982,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/noa.png",
         "sector": "startups",
+        "rel": "startups/noa.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Noa"
@@ -724,6 +990,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/plasti-co-pack.png",
         "sector": "startups",
+        "rel": "startups/plasti-co-pack.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Plasti Co Pack"
@@ -731,6 +998,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/plastihub.png",
         "sector": "startups",
+        "rel": "startups/plastihub.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Plastihub"
@@ -738,6 +1006,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/qatar-filters.png",
         "sector": "startups",
+        "rel": "startups/qatar-filters.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Qatar Filters"
@@ -745,6 +1014,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/royal-pet.png",
         "sector": "startups",
+        "rel": "startups/royal-pet.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Royal Pet"
@@ -752,6 +1022,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/royal-vet-clinic.png",
         "sector": "startups",
+        "rel": "startups/royal-vet-clinic.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Royal Vet Clinic"
@@ -759,6 +1030,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/startup-08.png",
         "sector": "startups",
+        "rel": "startups/startup-08.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Startup 08"
@@ -766,6 +1038,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/startup-13.png",
         "sector": "startups",
+        "rel": "startups/startup-13.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Startup 13"
@@ -773,6 +1046,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/the-pro-english.png",
         "sector": "startups",
+        "rel": "startups/the-pro-english.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "The Pro English"
@@ -780,6 +1054,7 @@ window.SohailaContent = {
       {
         "src": "../../assets/client-logos/startups/wingoo.png",
         "sector": "startups",
+        "rel": "startups/wingoo.png",
         "trustedByCategory": null,
         "classificationStatus": "pending-classification",
         "name": "Wingoo"
@@ -852,13 +1127,7 @@ window.SohailaContent = {
         "source": "SOW page 6 image"
       }
     ],
-    "publicDisplayPolicy": "Do not publish unverified image metrics as confirmed results unless separately approved.",
-    "v1CardsCandidate": [
-      "Build Stronger Market Positions",
-      "Develop More Valuable Products & Offers",
-      "Acquire & Convert the Right Customers",
-      "Unlock Business Growth Opportunities"
-    ]
+    "publicDisplayPolicy": "Do not publish unverified image metrics as confirmed results unless separately approved."
   },
   "markets": {
     "eyebrow": "CROSS-INDUSTRY EXPERIENCE",
@@ -942,7 +1211,8 @@ window.SohailaContent = {
         "price": "$60",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "What's Included"
       },
       {
         "id": "svc.partnership.strategy",
@@ -960,7 +1230,8 @@ window.SohailaContent = {
         "price": "$400",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "What's Included"
       },
       {
         "id": "svc.partnership.retainer",
@@ -978,7 +1249,8 @@ window.SohailaContent = {
         "price": "$600/month",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "What's Included"
       },
       {
         "id": "svc.partnership.fractional",
@@ -996,7 +1268,8 @@ window.SohailaContent = {
         "price": "$1,000",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "What's Included"
       },
       {
         "id": "svc.special.copy",
@@ -1013,7 +1286,8 @@ window.SohailaContent = {
         "price": "$500",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "Service Includes"
       },
       {
         "id": "svc.special.funnel",
@@ -1030,7 +1304,8 @@ window.SohailaContent = {
         "price": "$1,000",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "Service Includes"
       },
       {
         "id": "svc.special.ads",
@@ -1047,7 +1322,8 @@ window.SohailaContent = {
         "price": "$800",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "Service Includes"
       },
       {
         "id": "svc.special.brand-ads",
@@ -1064,7 +1340,8 @@ window.SohailaContent = {
         "price": "$800",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "Service Includes"
       },
       {
         "id": "svc.special.offer",
@@ -1081,9 +1358,11 @@ window.SohailaContent = {
         "price": "$2,000",
         "ctaEn": "Request This Service",
         "status": "locked",
-        "arabicStatus": "missing"
+        "arabicStatus": "missing",
+        "includesLabelEn": "Service Includes"
       }
-    ]
+    ],
+    "partnershipHeadingEn": "Strategic Partnership Services"
   },
   "contact": {
     "eyebrow": "LET'S BUILD WHAT'S NEXT",
@@ -1329,14 +1608,19 @@ window.SohailaContent = {
       "menuClose": "Close menu",
       "skip": "Skip to content",
       "requestService": "Request This Service",
+      "details": "Details",
       "exploreServices": "Explore My Services",
-      "translationFallback": "Arabic translation pending approval",
-      "pageUnavailable": "Page coming in a later phase",
+      "pageUnavailable": "This page will be available in a later phase.",
       "privacyMissing": "Privacy Policy URL pending deployment configuration",
       "emailPrepared": "Your email application should open with your inquiry. If it does not, copy the message and email manually.",
       "validationRequired": "Please complete the required fields.",
+      "validationEmail": "Enter a valid business email.",
       "pauseWall": "Pause",
-      "playWall": "Play"
+      "playWall": "Play",
+      "devBanner": "Development preview — Arabic marketing copy pending approval.",
+      "required": "required",
+      "selectService": "Select a service",
+      "select": "Select"
     },
     "ar": {
       "themeLight": "فاتح",
@@ -1345,20 +1629,30 @@ window.SohailaContent = {
       "langAr": "ع",
       "menuOpen": "فتح القائمة",
       "menuClose": "إغلاق القائمة",
-      "skip": "تخطى إلى المحتوى",
+      "skip": "تخطَّ إلى المحتوى",
       "requestService": "اطلب هذه الخدمة",
+      "details": "التفاصيل",
       "exploreServices": "استكشف خدماتي",
-      "translationFallback": "الترجمة العربية بانتظار الاعتماد",
-      "pageUnavailable": "الصفحة ستتوفر في مرحلة لاحقة",
+      "pageUnavailable": "ستتوفر هذه الصفحة في مرحلة لاحقة.",
       "privacyMissing": "رابط سياسة الخصوصية بانتظار إعداد النشر",
-      "emailPrepared": "يفترض أن يفتح تطبيق البريد برسالتك. إن لم يحدث، انسخ الرسالة وأرسلها يدوياً.",
+      "emailPrepared": "يفترض أن يفتح تطبيق البريد برسالتك. إن لم يحدث، انسخ الرسالة وأرسلها يدويًا.",
       "validationRequired": "يرجى إكمال الحقول المطلوبة.",
+      "validationEmail": "أدخل بريدًا إلكترونيًا تجاريًا صالحًا.",
       "pauseWall": "إيقاف",
-      "playWall": "تشغيل"
+      "playWall": "تشغيل",
+      "devBanner": "معاينة تطوير — المحتوى التسويقي العربي بانتظار الاعتماد.",
+      "required": "مطلوب",
+      "selectService": "اختر خدمة",
+      "select": "اختر"
     }
   },
   "arMatched": {
     "roleEn": "خبيرة استراتيجيات العلامة التجارية والتسويق ونمو الأعمال",
     "taglineEn": "بناء العلامات التجارية. صياغة الاستراتيجيات. قيادة النمو."
+  },
+  "i18nStatus": {
+    "uiControls": "provisional-pending-approval",
+    "marketingCopy": "missing-or-pending-approval",
+    "matchedIdentity": "from-v1-pending-approval"
   }
 };

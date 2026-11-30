@@ -1,9 +1,9 @@
 # 07 — Implementation Plan
 
-**Updated:** Phase 02 — Discovery Corrections & Pre-Design Preparation  
+**Updated:** Phase 03.1 — Independent Prototype Refinement complete; awaiting Phase 04 selection  
 **Rule:** Do not select a single design direction before three homepage concepts are visually reviewed.  
 **Rule:** Every homepage concept must consider EN / AR / Light / Dark / Desktop / Tablet / Mobile from the start.  
-**Rule:** No production HTML/CSS/JS until Phase 03 begins.
+**Rule:** No remaining production pages until Phase 04 design selection.
 
 ---
 
@@ -57,7 +57,15 @@ Requirements for **each** concept:
 - Motion planned per design system; reduced-motion safe  
 
 **Status:** Complete for exploration — see `concepts/`, `13-CONCEPT-REVIEW.md`, `14-PROTOTYPE-QA-REPORT.md`  
-**Gate:** Visual review of all three concepts (user)  
+
+### Phase 03.1 — Independent Prototype Refinement
+
+- Content mount corrections, remove public dev notes, SVG mask logo reveal, reveal reliability  
+- Industry client mappings, concept-specific Trusted By, bilingual UI foundation  
+- Comparison dashboard with real screenshots, 108-combo responsive matrix, regenerated evidence  
+- Reports: `15-PROTOTYPE-REFINEMENT-REPORT.md`, updated `13`/`14`, `ARABIC-TRANSLATION-INVENTORY.md`  
+- **Status:** Complete  
+- **Gate:** Phase 04 visual selection (do not start remaining production pages)
 
 ---
 

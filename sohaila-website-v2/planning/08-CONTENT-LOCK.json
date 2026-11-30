@@ -451,7 +451,8 @@
               "price": "$60",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "What's Included"
             },
             {
               "id": "svc.partnership.strategy",
@@ -469,7 +470,8 @@
               "price": "$400",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "What's Included"
             },
             {
               "id": "svc.partnership.retainer",
@@ -487,7 +489,8 @@
               "price": "$600/month",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "What's Included"
             },
             {
               "id": "svc.partnership.fractional",
@@ -505,7 +508,8 @@
               "price": "$1,000",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "What's Included"
             },
             {
               "id": "svc.special.copy",
@@ -522,7 +526,8 @@
               "price": "$500",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "Service Includes"
             },
             {
               "id": "svc.special.funnel",
@@ -539,7 +544,8 @@
               "price": "$1,000",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "Service Includes"
             },
             {
               "id": "svc.special.ads",
@@ -556,7 +562,8 @@
               "price": "$800",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "Service Includes"
             },
             {
               "id": "svc.special.brand-ads",
@@ -573,7 +580,8 @@
               "price": "$800",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "Service Includes"
             },
             {
               "id": "svc.special.offer",
@@ -590,7 +598,8 @@
               "price": "$2,000",
               "ctaEn": "Request This Service",
               "status": "locked",
-              "arabicStatus": "missing"
+              "arabicStatus": "missing",
+              "includesLabelEn": "Service Includes"
             }
           ],
           "specializedIntroEn": {

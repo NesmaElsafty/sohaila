@@ -13,7 +13,7 @@
   background:
     radial-gradient(circle at 85% 15%, rgba(181,211,52,0.22), transparent 28%),
     linear-gradient(135deg, var(--sh-brand) 0%, #c70b55 42%, var(--sh-bg-main) 42.1%);
-  color: #fff; padding-bottom: 0;
+  color: #fff; padding-bottom: 0; overflow: hidden;
 }
 .sh-concept-b[data-theme="dark"] .sh-hero {
   background:
@@ -60,9 +60,12 @@
 .sh-concept-b .sh-industry__name { font-family: var(--sh-font-display); font-size: 1.2rem; font-weight: 800; line-height: 1.15; }
 .sh-concept-b .sh-industries-wrap { display: grid; gap: 1rem; }
 
-.sh-concept-b .sh-trusted__viewport {
-  margin-top: 1rem; padding: 1rem; background: var(--sh-bg-main);
-  border: 2px solid var(--sh-brand); transform: rotate(-0.4deg);
+.sh-concept-b .sh-trusted__creative {
+  margin-top: 1rem; padding: 1.15rem 0.5rem; background: var(--sh-bg-main);
+  border: 2px solid var(--sh-brand); transform: rotate(-0.35deg);
+}
+.sh-concept-b .sh-trusted__creative .sh-logo-tile {
+  border-radius: 1rem 0.25rem; border-width: 2px; border-color: color-mix(in srgb, var(--sh-brand) 35%, var(--sh-border));
 }
 
 .sh-concept-b .sh-about__grid {
@@ -98,8 +101,7 @@
   border-radius: 0 2rem 0 2rem; position: relative; overflow: hidden;
 }
 .sh-concept-b .sh-impact__inner .sh-eyebrow { color: var(--sh-lime); }
-.sh-concept-b .sh-impact__inner .sh-note,
-.sh-concept-b .sh-impact__body { color: rgba(255,255,255,0.9); }
+.sh-concept-b .sh-impact__body { color: rgba(255,255,255,0.92); }
 .sh-concept-b .sh-impact__inner .sh-display { font-size: clamp(2.4rem, 1.6rem + 3vw, 4.4rem); max-width: 14ch; }
 
 .sh-concept-b .sh-markets__grid {
@@ -128,17 +130,22 @@
   color: #fff;
 }
 .sh-concept-b .sh-contact .sh-eyebrow { color: var(--sh-lime); }
-.sh-concept-b .sh-contact a { color: #fff; }
+.sh-concept-b .sh-contact a { color: #fff; text-decoration-color: rgba(255,255,255,0.7); }
 .sh-concept-b .sh-contact__grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 1.5rem; }
-.sh-concept-b .sh-contact .sh-form fieldset,
+.sh-concept-b .sh-contact .sh-form fieldset {
+  background: #fff; color: #202020; border-color: rgba(255,255,255,0.45);
+}
 .sh-concept-b .sh-contact .sh-field input,
 .sh-concept-b .sh-contact .sh-field select,
 .sh-concept-b .sh-contact .sh-field textarea {
-  background: rgba(255,255,255,0.96); color: #202020; border-color: rgba(255,255,255,0.35);
+  background: #f7f4f5; color: #202020; border-color: rgba(32,32,32,0.18);
 }
-.sh-concept-b .sh-contact .sh-form__privacy { color: rgba(255,255,255,0.86); }
+.sh-concept-b .sh-contact .sh-field input::placeholder,
+.sh-concept-b .sh-contact .sh-field textarea::placeholder { color: #5c4a52; opacity: 0.9; }
+.sh-concept-b .sh-contact .sh-choice { background: #f7f4f5; color: #202020; }
+.sh-concept-b .sh-contact .sh-form__privacy { color: rgba(255,255,255,0.92); }
+.sh-concept-b .sh-contact .sh-field__error { color: #fff; background: #8f083c; padding: 0.15rem 0.4rem; border-radius: 0.25rem; }
 
-.sh-concept-b .sh-note { color: var(--sh-text-2); font-size: 0.86rem; }
 .sh-concept-b .sh-subhead { font-family: var(--sh-font-display); font-size: 1.55rem; }
 .sh-concept-b .sh-channels { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
 

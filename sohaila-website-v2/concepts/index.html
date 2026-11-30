@@ -6,78 +6,202 @@
   <title>Sohaila V2 — Homepage Concept Comparison (Dev)</title>
   <link rel="stylesheet" href="./shared/base.css" />
   <style>
-    .cmp { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-    .cmp h1 { font-family: var(--sh-font-display), sans-serif; font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); margin: 0 0 0.5rem; }
-    .cmp-grid { display: grid; gap: 1rem; margin-top: 2rem; }
-    @media (min-width: 900px) { .cmp-grid { grid-template-columns: repeat(3, 1fr); } }
+    .cmp { max-width: 1280px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-family: "DM Sans", sans-serif; color: #202020; }
+    .cmp h1 { font-family: "Barlow Condensed", sans-serif; font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); margin: 0 0 0.5rem; }
+    .cmp-grid { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+    @media (min-width: 980px) { .cmp-grid { grid-template-columns: repeat(3, 1fr); } }
     .cmp-card {
-      border: 1px solid rgba(237,12,101,.16); border-radius: 1rem; padding: 1.25rem; background: #fff;
+      border: 1px solid rgba(237,12,101,.16); border-radius: 1rem; padding: 1rem; background: #fff;
       display: grid; gap: 0.75rem; align-content: start;
     }
-    .cmp-card h2 { margin: 0; font-family: var(--sh-font-display), sans-serif; font-size: 1.6rem; }
-    .cmp-card p { margin: 0; color: #5c4a52; }
+    .cmp-card h2 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-size: 1.55rem; }
+    .cmp-card p { margin: 0; color: #5c4a52; font-size: 0.92rem; }
     .cmp-actions { display: grid; gap: 0.4rem; }
     .cmp-actions a {
-      display: inline-flex; justify-content: center; align-items: center; min-height: 2.5rem;
-      border-radius: .4rem; text-decoration: none; font-weight: 600; background: #c70b55; color: #fff;
+      display: inline-flex; justify-content: center; align-items: center; min-height: 2.45rem;
+      border-radius: .4rem; text-decoration: none; font-weight: 600; background: #c70b55; color: #fff; font-size: 0.9rem;
     }
     .cmp-actions a.secondary { background: #fbeff3; color: #c70b55; }
-    .cmp-note { margin-top: 2rem; padding: 1rem; background: #f7f4f5; border-radius: .75rem; font-size: .92rem; }
-    .thumb {
-      aspect-ratio: 16/10; background: #fbeff3; border-radius: .75rem; display: grid; place-items: center;
-      font-family: var(--sh-font-display), sans-serif; font-weight: 800; color: #ed0c65; font-size: 1.4rem;
+    .cmp-note { margin-top: 2rem; padding: 1rem 1.15rem; background: #f7f4f5; border-radius: .75rem; font-size: .92rem; }
+    .thumb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem; }
+    .thumb-grid figure { margin: 0; background: #fbeff3; border-radius: 0.55rem; overflow: hidden; border: 1px solid rgba(237,12,101,.12); }
+    .thumb-grid img { width: 100%; height: 88px; object-fit: cover; object-position: top center; display: block; background: #fff; }
+    .thumb-grid figcaption { font-size: 0.68rem; padding: 0.25rem 0.4rem; color: #5c4a52; }
+    .state-bar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.25rem 0 0.25rem; }
+    .state-bar button {
+      border: 1px solid rgba(237,12,101,.2); background: #fff; border-radius: 999px; padding: 0.35rem 0.75rem;
+      font-weight: 600; font-size: 0.78rem; cursor: pointer;
     }
+    .state-bar button[aria-pressed="true"] { background: #c70b55; color: #fff; border-color: transparent; }
+    .compare-strip { display: grid; gap: 0.75rem; margin-top: 1rem; }
+    @media (min-width: 900px) { .compare-strip { grid-template-columns: repeat(3, 1fr); } }
+    .compare-strip figure { margin: 0; border: 1px solid rgba(237,12,101,.14); border-radius: 0.75rem; overflow: hidden; background: #fff; }
+    .compare-strip img { width: 100%; height: 220px; object-fit: cover; object-position: top center; display: block; }
+    .compare-strip figcaption { padding: 0.5rem 0.65rem; font-size: 0.8rem; color: #5c4a52; }
+    .meta-list { margin: 0; padding-inline-start: 1.1rem; color: #5c4a52; font-size: 0.86rem; }
+    .meta-list li { margin: 0.2rem 0; }
+    .eyebrow { font-family: "Barlow Condensed", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #ed0c65; font-weight: 700; font-size: 0.8rem; margin: 0 0 0.5rem; }
   </style>
 </head>
 <body>
   <div class="sh-site" data-theme="light" style="min-height:100vh">
     <div class="cmp">
-      <p class="sh-eyebrow">Development only — not in production sitemap</p>
+      <p class="eyebrow">Development only — not in production sitemap</p>
       <h1>Homepage Concept Comparison</h1>
-      <p>Three complete Phase 03 prototypes sharing locked content and assets. Open each concept, then toggle Light/Dark and EN/AR inside the prototype.</p>
+      <p>Three Phase 03.1 refined prototypes with identical locked content. Use the state controls to compare language/theme crops, then open full prototypes.</p>
+
+      <div class="state-bar" role="group" aria-label="Preview state">
+        <button type="button" data-state="en-light" aria-pressed="true">EN Light</button>
+        <button type="button" data-state="en-dark" aria-pressed="false">EN Dark</button>
+        <button type="button" data-state="ar-light" aria-pressed="false">AR Light</button>
+        <button type="button" data-state="ar-dark" aria-pressed="false">AR Dark</button>
+        <button type="button" data-device="desktop" aria-pressed="true">Desktop 1440</button>
+        <button type="button" data-device="mobile" aria-pressed="false">Mobile 390</button>
+      </div>
+
+      <div class="compare-strip" id="compare-strip" aria-live="polite"></div>
 
       <div class="cmp-grid">
-        <article class="cmp-card">
-          <div class="thumb">A</div>
-          <h2>Strategic Editorial</h2>
-          <p>Premium editorial personal branding — asymmetric type, magazine spreads, refined metrics.</p>
+        <article class="cmp-card" data-concept="strategic-editorial">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="Concept A desktop preview" src="../reviews/screenshots/strategic-editorial/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="Concept A mobile preview" src="../reviews/screenshots/strategic-editorial/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>A — Strategic Editorial</h2>
+          <p><strong>Rationale:</strong> Magazine-grade asymmetry, condensed display type, and editorial separators for senior consulting credibility.</p>
+          <ul class="meta-list">
+            <li><strong>Strengths:</strong> Typographic authority, calm service reading, index-style industries.</li>
+            <li><strong>Limitations:</strong> Less expressive brand drama than B; denser text rhythm on mobile.</li>
+            <li><strong>Approval deps:</strong> Final Arabic marketing copy; privacy URL; pending impact metrics.</li>
+          </ul>
           <div class="cmp-actions">
-            <a href="./strategic-editorial/index.html">Open Concept A</a>
-            <a class="secondary" href="./strategic-editorial/index.html#home-work-with-me">Jump to Services</a>
+            <a href="./strategic-editorial/index.html">Full-page preview</a>
+            <a class="secondary" href="../reviews/screenshots/strategic-editorial/">Screenshot folder</a>
           </div>
         </article>
-        <article class="cmp-card">
-          <div class="thumb">B</div>
-          <h2>Creative Authority</h2>
-          <p>Expressive fuchsia-led composition — calligraphy watermark energy with executive discipline.</p>
+
+        <article class="cmp-card" data-concept="creative-authority">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="Concept B desktop preview" src="../reviews/screenshots/creative-authority/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="Concept B mobile preview" src="../reviews/screenshots/creative-authority/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>B — Creative Authority</h2>
+          <p><strong>Rationale:</strong> Fuchsia-led graphic composition with layered photography and calligraphy-inspired brand energy.</p>
+          <ul class="meta-list">
+            <li><strong>Strengths:</strong> Highest brand recognition; distinctive section transitions; memorable contact plane.</li>
+            <li><strong>Limitations:</strong> Requires careful contrast management on fuchsia surfaces; more visual weight.</li>
+            <li><strong>Approval deps:</strong> Final Arabic marketing copy; privacy URL; pending impact metrics.</li>
+          </ul>
           <div class="cmp-actions">
-            <a href="./creative-authority/index.html">Open Concept B</a>
-            <a class="secondary" href="./creative-authority/index.html#home-contact">Jump to Contact</a>
+            <a href="./creative-authority/index.html">Full-page preview</a>
+            <a class="secondary" href="../reviews/screenshots/creative-authority/">Screenshot folder</a>
           </div>
         </article>
-        <article class="cmp-card">
-          <div class="thumb">C</div>
-          <h2>Executive Contemporary</h2>
-          <p>Modular consulting clarity — bento metrics, strong service comparison, precise inquiry UX.</p>
+
+        <article class="cmp-card" data-concept="executive-contemporary">
+          <div class="thumb-grid">
+            <figure><img data-shot="desktop" alt="Concept C desktop preview" src="../reviews/screenshots/executive-contemporary/en-light-desktop-1440.png" /><figcaption>Desktop</figcaption></figure>
+            <figure><img data-shot="mobile" alt="Concept C mobile preview" src="../reviews/screenshots/executive-contemporary/en-light-mobile-390.png" /><figcaption>Mobile</figcaption></figure>
+          </div>
+          <h2>C — Executive Contemporary</h2>
+          <p><strong>Rationale:</strong> Modular commercial clarity with premium service comparison and conversion-forward form composition.</p>
+          <ul class="meta-list">
+            <li><strong>Strengths:</strong> Clear hierarchy, strong inquiry UX, institutional modular structure.</li>
+            <li><strong>Limitations:</strong> Can read more “system” than personal brand if over-modularized.</li>
+            <li><strong>Approval deps:</strong> Final Arabic marketing copy; privacy URL; pending impact metrics.</li>
+          </ul>
           <div class="cmp-actions">
-            <a href="./executive-contemporary/index.html">Open Concept C</a>
-            <a class="secondary" href="./executive-contemporary/index.html#home-work-with-me">Jump to Services</a>
+            <a href="./executive-contemporary/index.html">Full-page preview</a>
+            <a class="secondary" href="../reviews/screenshots/executive-contemporary/">Screenshot folder</a>
           </div>
         </article>
       </div>
 
       <div class="cmp-note">
-        <strong>Known content limitations</strong>
+        <strong>Development-only limitations (kept out of public marketing sections)</strong>
         <ul>
-          <li>Arabic: matched identity strings only; SOW-only copy shows pending-approval marker in AR mode.</li>
-          <li>Insights / About / Expertise / Selected Work destinations are marked unavailable in Phase 03.</li>
-          <li>SOW page-6 image metrics (AED 10M / 90% / 9x) are pending confirmation and not displayed as verified results.</li>
+          <li>Arabic marketing copy remains pending approval; prototypes show one concise AR-mode preview notice.</li>
+          <li>Insights / About / Expertise / Selected Work destinations remain unavailable in this phase.</li>
+          <li>SOW page-6 image metrics (AED 10M / 90% / 9x) are pending confirmation and are not displayed as verified results.</li>
           <li>Privacy Policy URL is unset (deployment blocker for linking).</li>
-          <li>Government/startup logos pending Trusted By classification.</li>
+          <li>Government/startup logos remain pending Trusted By wall classification where not mapped.</li>
+          <li>Industry category <em>Media &amp; Creative Industries</em> has no verified client-logo associations yet.</li>
+          <li>Logo reveal uses original SVG mask + embedded artwork (handwriting-inspired; no authentic stroke-path animation available).</li>
         </ul>
-        <p><strong>Design rationale:</strong> A prioritizes seniority and readability; B maximizes brand recognition; C optimizes commercial comparison — final selection is Phase 04.</p>
+        <p><strong>Phase gate:</strong> visual selection is Phase 04 — this dashboard does not pick a winner.</p>
       </div>
     </div>
   </div>
+  <script>
+    (function () {
+      const concepts = ["strategic-editorial", "creative-authority", "executive-contemporary"];
+      const labels = {
+        "strategic-editorial": "A — Strategic Editorial",
+        "creative-authority": "B — Creative Authority",
+        "executive-contemporary": "C — Executive Contemporary",
+      };
+      let state = "en-light";
+      let device = "desktop";
+
+      function shotPath(concept) {
+        const size = device === "desktop" ? "desktop-1440" : "mobile-390";
+        return "../reviews/screenshots/" + concept + "/" + state + "-" + size + ".png";
+      }
+
+      function renderStrip() {
+        const strip = document.getElementById("compare-strip");
+        strip.innerHTML = concepts
+          .map((c) => {
+            const src = shotPath(c);
+            return (
+              "<figure><img src=\"" +
+              src +
+              "\" alt=\"" +
+              labels[c] +
+              " " +
+              state +
+              " " +
+              device +
+              "\" /><figcaption>" +
+              labels[c] +
+              " · " +
+              state +
+              " · " +
+              device +
+              "</figcaption></figure>"
+            );
+          })
+          .join("");
+
+        document.querySelectorAll(".cmp-card").forEach((card) => {
+          const c = card.getAttribute("data-concept");
+          const desk = card.querySelector('[data-shot="desktop"]');
+          const mob = card.querySelector('[data-shot="mobile"]');
+          if (desk) desk.src = "../reviews/screenshots/" + c + "/" + state + "-desktop-1440.png";
+          if (mob) mob.src = "../reviews/screenshots/" + c + "/" + state + "-mobile-390.png";
+        });
+      }
+
+      document.querySelectorAll(".state-bar [data-state]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state = btn.getAttribute("data-state");
+          document.querySelectorAll(".state-bar [data-state]").forEach((b) =>
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false")
+          );
+          renderStrip();
+        });
+      });
+      document.querySelectorAll(".state-bar [data-device]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          device = btn.getAttribute("data-device");
+          document.querySelectorAll(".state-bar [data-device]").forEach((b) =>
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false")
+          );
+          renderStrip();
+        });
+      });
+      renderStrip();
+    })();
+  </script>
 </body>
 </html>

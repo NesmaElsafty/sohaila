@@ -1,8 +1,8 @@
 # 13 — Concept Review
 
-**Phase:** 03 Homepage exploration  
-**Review basis:** Implemented prototypes + 24 Playwright screenshots + functional QA JSON  
-**Note:** Final selection remains with the user (Phase 04).
+**Phase:** 03.1 refined homepage exploration  
+**Review basis:** Refined prototypes + regenerated 24 Playwright screenshots + `_phase-03-1-qa.json` (108 matrix)  
+**Note:** Final selection remains with the user (Phase 04). Scores are intentionally not inflated after refinement.
 
 ---
 
@@ -36,38 +36,36 @@
 ### Concept A — Strategic Editorial
 Strengths: senior tone, typographic authority, clear section rhythm, excellent readability for long bilingual content ahead.  
 Weaknesses: quieter brand “spectacle”; industry index can feel text-heavy before expand.  
-Refinement applied: header logo specificity fix; counter structure for Working Since; shared motion/form hardening.
+Refinement applied: editorial logo belt; Explore My Services restored; public pending notes removed; SVG mask loader; reveal reliability; industry client examples.
 
 ### Concept B — Creative Authority
 Strengths: highest brand recognition, memorable hero/impact/contact moments, distinct from A/C.  
 Weaknesses: more risk of decoration over clarity on mobile; fuchsia contact form needs ongoing contrast vigilance.  
-Refinement applied: hero watermark max-height; logo header fix inherited; accordion service details for density control.
+Refinement applied: layered logo track + pause/play; contact field contrast hardening; hero overflow containment; shared content/CTA/form fixes.
 
 ### Concept C — Executive Contemporary
 Strengths: commercial clarity, modular hero metrics, strongest service comparison posture, GHL-friendly blocks.  
 Weaknesses: closer to contemporary consulting patterns — must keep photography/brand accents sharp to avoid template feel.  
-Refinement applied: same shared content/QA fixes; open service cards for comparison scanning.
+Refinement applied: modular logo groups; meta description fix; shared content/CTA/form/motion corrections.
 
 ---
 
 ## Measured technical parity
 
-All three concepts (Playwright functional QA):
+All three concepts (Phase 03.1 Playwright harness):
 
-- 10 active sections, §07 absent  
-- 9 correct prices with `$`  
-- Service CTA → `Product & Offer Development` prefill OK  
-- No horizontal overflow at 1440  
-- Theme + Arabic RTL toggles OK  
+- 10 active sections, §07 absent; Explore My Services rendered  
+- 9 correct prices with `$`; Service Includes vs What's Included correct  
+- All 9 service CTAs prefill + preserve values (×3 concepts)  
+- Responsive matrix **108/108** pass (overflow/clip checks)  
+- Theme + Arabic RTL toggles OK; provisional AR UI only  
 - No page console errors observed during QA run  
-- Industry expanders keyboard/ARIA wired  
+- Industry expanders show verified client examples (media unresolved)  
 
 ---
 
-## Recommendation (non-binding)
+## Recommendation (non-binding — Phase 04 only)
 
-**Primary recommendation for Phase 04 discussion: Concept A (Strategic Editorial)**, with selective adoption of Concept B’s hero graphic energy and Concept C’s service/form modular clarity if a hybrid is desired.
+This review **does not select a winner**. Scores remain directional for discussion. B leads originality; A leads premium editorial credibility; C leads commercial comparison UX.
 
-Rationale: high-ticket executive audiences respond to A’s authority and readability, while measured totals remain competitive. B wins originality; C wins commercial UX.
-
-**User decision required in Phase 04.** Do not treat this as approval.
+**User decision required in Phase 04.**

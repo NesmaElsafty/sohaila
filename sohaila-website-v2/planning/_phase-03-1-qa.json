@@ -1,0 +1,1616 @@
+{
+  "base": "http://127.0.0.1:50845",
+  "content": [
+    {
+      "concept": "strategic-editorial",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-07-absent",
+          "detail": ""
+        },
+        {
+          "check": "four-hero-counters",
+          "detail": "4"
+        },
+        {
+          "check": "working-since-2014",
+          "detail": ""
+        },
+        {
+          "check": "working-since-not-animated",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "trusted-categories",
+          "detail": "['all', 'Corporate Brands', 'Healthcare', 'High-Ticket Businesses', 'Real Estate', 'Consumer Brands']"
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "nine-prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore-my-services",
+          "detail": ""
+        },
+        {
+          "check": "partnership-whats-included-label",
+          "detail": "[{'id': 'svc.partnership.consultation', 'includes': \"What's Included\"}, {'id': 'svc.partnership.strategy', 'includes': \"What's Included\"}, {'id': 'svc.partnership.retainer', 'includes': \"What's Included\"}, {'id': 'svc.partnership.fractional', 'includes': \"What's Included\"}]"
+        },
+        {
+          "check": "specialized-service-includes-label",
+          "detail": "[{'id': 'svc.special.copy', 'includes': 'Service Includes'}, {'id': 'svc.special.funnel', 'includes': 'Service Includes'}, {'id': 'svc.special.ads', 'includes': 'Service Includes'}, {'id': 'svc.special.brand-ads', 'includes': 'Service Includes'}, {'id': 'svc.special.offer', 'includes': 'Service Includes'}]"
+        },
+        {
+          "check": "industry-clients-media-unresolved-empty",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "industry-clients-mapped-present",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "no-public-sh-note",
+          "detail": "0"
+        },
+        {
+          "check": "reveal-not-hidden-before-init-path",
+          "detail": ""
+        },
+        {
+          "check": "motion-ready-or-visible",
+          "detail": ""
+        },
+        {
+          "check": "loader-dismissed",
+          "detail": ""
+        }
+      ],
+      "failed": [],
+      "pending": []
+    },
+    {
+      "concept": "creative-authority",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-07-absent",
+          "detail": ""
+        },
+        {
+          "check": "four-hero-counters",
+          "detail": "4"
+        },
+        {
+          "check": "working-since-2014",
+          "detail": ""
+        },
+        {
+          "check": "working-since-not-animated",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "trusted-categories",
+          "detail": "['all', 'Corporate Brands', 'Healthcare', 'High-Ticket Businesses', 'Real Estate', 'Consumer Brands']"
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "nine-prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore-my-services",
+          "detail": ""
+        },
+        {
+          "check": "partnership-whats-included-label",
+          "detail": "[{'id': 'svc.partnership.consultation', 'includes': \"What's Included\"}, {'id': 'svc.partnership.strategy', 'includes': \"What's Included\"}, {'id': 'svc.partnership.retainer', 'includes': \"What's Included\"}, {'id': 'svc.partnership.fractional', 'includes': \"What's Included\"}]"
+        },
+        {
+          "check": "specialized-service-includes-label",
+          "detail": "[{'id': 'svc.special.copy', 'includes': 'Service Includes'}, {'id': 'svc.special.funnel', 'includes': 'Service Includes'}, {'id': 'svc.special.ads', 'includes': 'Service Includes'}, {'id': 'svc.special.brand-ads', 'includes': 'Service Includes'}, {'id': 'svc.special.offer', 'includes': 'Service Includes'}]"
+        },
+        {
+          "check": "industry-clients-media-unresolved-empty",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "industry-clients-mapped-present",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "no-public-sh-note",
+          "detail": "0"
+        },
+        {
+          "check": "reveal-not-hidden-before-init-path",
+          "detail": ""
+        },
+        {
+          "check": "motion-ready-or-visible",
+          "detail": ""
+        },
+        {
+          "check": "loader-dismissed",
+          "detail": ""
+        }
+      ],
+      "failed": [],
+      "pending": []
+    },
+    {
+      "concept": "executive-contemporary",
+      "passed": [
+        {
+          "check": "ten-sections",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-order",
+          "detail": "['home.hero', 'home.credibility', 'home.trusted-by', 'home.about-me', 'home.strategic-expertise', 'home.business-impact', 'home.industries-markets', 'home.education-credentials', 'home.work-with-me', 'home.contact']"
+        },
+        {
+          "check": "section-07-absent",
+          "detail": ""
+        },
+        {
+          "check": "four-hero-counters",
+          "detail": "4"
+        },
+        {
+          "check": "working-since-2014",
+          "detail": ""
+        },
+        {
+          "check": "working-since-not-animated",
+          "detail": ""
+        },
+        {
+          "check": "eight-industries",
+          "detail": ""
+        },
+        {
+          "check": "trusted-categories",
+          "detail": "['all', 'Corporate Brands', 'Healthcare', 'High-Ticket Businesses', 'Real Estate', 'Consumer Brands']"
+        },
+        {
+          "check": "six-expertise",
+          "detail": ""
+        },
+        {
+          "check": "nine-services",
+          "detail": ""
+        },
+        {
+          "check": "nine-prices",
+          "detail": "['$60', '$400', '$600/month', '$1,000', '$500', '$1,000', '$800', '$800', '$2,000']"
+        },
+        {
+          "check": "explore-my-services",
+          "detail": ""
+        },
+        {
+          "check": "partnership-whats-included-label",
+          "detail": "[{'id': 'svc.partnership.consultation', 'includes': \"What's Included\"}, {'id': 'svc.partnership.strategy', 'includes': \"What's Included\"}, {'id': 'svc.partnership.retainer', 'includes': \"What's Included\"}, {'id': 'svc.partnership.fractional', 'includes': \"What's Included\"}]"
+        },
+        {
+          "check": "specialized-service-includes-label",
+          "detail": "[{'id': 'svc.special.copy', 'includes': 'Service Includes'}, {'id': 'svc.special.funnel', 'includes': 'Service Includes'}, {'id': 'svc.special.ads', 'includes': 'Service Includes'}, {'id': 'svc.special.brand-ads', 'includes': 'Service Includes'}, {'id': 'svc.special.offer', 'includes': 'Service Includes'}]"
+        },
+        {
+          "check": "industry-clients-media-unresolved-empty",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "industry-clients-mapped-present",
+          "detail": "{'ind.high-ticket': 6, 'ind.healthcare': 5, 'ind.real-estate': 6, 'ind.retail': 6, 'ind.corporate': 4, 'ind.digital': 3, 'ind.government': 1, 'ind.media': 0}"
+        },
+        {
+          "check": "no-public-sh-note",
+          "detail": "0"
+        },
+        {
+          "check": "reveal-not-hidden-before-init-path",
+          "detail": ""
+        },
+        {
+          "check": "motion-ready-or-visible",
+          "detail": ""
+        },
+        {
+          "check": "loader-dismissed",
+          "detail": ""
+        }
+      ],
+      "failed": [],
+      "pending": []
+    }
+  ],
+  "functional": [
+    {
+      "concept": "strategic-editorial",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "requestServiceSelected": true,
+          "dropdown": "Strategic Marketing Consultation",
+          "expected": "Strategic Marketing Consultation",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "requestServiceSelected": true,
+          "dropdown": "Brand & Marketing Strategy Development",
+          "expected": "Brand & Marketing Strategy Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "requestServiceSelected": true,
+          "dropdown": "Ongoing Marketing & Growth Partnership",
+          "expected": "Ongoing Marketing & Growth Partnership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "requestServiceSelected": true,
+          "dropdown": "Fractional Marketing Leadership",
+          "expected": "Fractional Marketing Leadership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Sales Copywriting",
+          "expected": "High-Ticket Sales Copywriting",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Funnel Development",
+          "expected": "High-Ticket Funnel Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Advertising Campaigns",
+          "expected": "High-Ticket Advertising Campaigns",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "requestServiceSelected": true,
+          "dropdown": "Business Brand Advertising & Growth",
+          "expected": "Business Brand Advertising & Growth",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "requestServiceSelected": true,
+          "dropdown": "Product & Offer Development",
+          "expected": "Product & Offer Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        }
+      ],
+      "form": {
+        "invalidCaught": true,
+        "mailto": "mailto:Sohaila.a.halim@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Request%20a%20Service%20%E2%80%94%20Sohaila%20Halim&body=Inquiry%20Type%3A%20Request%20a%20Service%0AFull%20Name%3A%20Sohaila%20QA%0ABusiness%20Email%3A%20qa%40example.com%0APhone%20%2F%20WhatsApp%3A%20%2B201012537915%0ACountry%3A%20Egypt%0ACompany%20%2F%20Brand%20%2F%20Project%20Name%3A%20Test%20Co%0ABusiness%20Type%20%2F%20Industry%3A%20Personal%20Brand%20%2F%20Expert%0AYour%20Role%20in%20the%20Business%3A%20Founder%20%2F%20Business%20Owner%0AService%20You're%20Interested%20In%3A%20Strategic%20Marketing%20Consultation%0A%0AProject%20%26%20Goals%3A%0AGrow%20premium%20offer%0A%0ANote%3A%20This%20message%20was%20prepared%20from%20the%20website%20inquiry%20form.%20A%20call%20is%20requested%20only%20if%20selected%20%E2%80%94%20this%20does%20not%20confirm%20a%20booking.%20Opening%20your%20email%20client%20does%20not%20confirm%20delivery.",
+        "mailtoHasRecipient": true,
+        "mailtoEncoded": true,
+        "payload::Request a Service": true,
+        "payload::Sohaila QA": true,
+        "payload::qa@example.com": true,
+        "payload::+201012537915": true,
+        "payload::Egypt": true,
+        "payload::Test Co": true,
+        "payload::Personal Brand / Expert": true,
+        "payload::Founder / Business Owner": true,
+        "payload::Strategic Marketing Consultation": true,
+        "payload::Grow premium offer": true,
+        "payload::does not confirm a booking": true,
+        "payload::does not confirm delivery": true
+      },
+      "nav": {
+        "themeDark": true,
+        "langAr": true,
+        "arDevBannerVisible": true,
+        "unavailableFeedback": true,
+        "logoFilterHealthcare": true
+      },
+      "console": []
+    },
+    {
+      "concept": "creative-authority",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "requestServiceSelected": true,
+          "dropdown": "Strategic Marketing Consultation",
+          "expected": "Strategic Marketing Consultation",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "requestServiceSelected": true,
+          "dropdown": "Brand & Marketing Strategy Development",
+          "expected": "Brand & Marketing Strategy Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "requestServiceSelected": true,
+          "dropdown": "Ongoing Marketing & Growth Partnership",
+          "expected": "Ongoing Marketing & Growth Partnership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "requestServiceSelected": true,
+          "dropdown": "Fractional Marketing Leadership",
+          "expected": "Fractional Marketing Leadership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Sales Copywriting",
+          "expected": "High-Ticket Sales Copywriting",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Funnel Development",
+          "expected": "High-Ticket Funnel Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Advertising Campaigns",
+          "expected": "High-Ticket Advertising Campaigns",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "requestServiceSelected": true,
+          "dropdown": "Business Brand Advertising & Growth",
+          "expected": "Business Brand Advertising & Growth",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "requestServiceSelected": true,
+          "dropdown": "Product & Offer Development",
+          "expected": "Product & Offer Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        }
+      ],
+      "form": {
+        "invalidCaught": true,
+        "mailto": "mailto:Sohaila.a.halim@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Request%20a%20Service%20%E2%80%94%20Sohaila%20Halim&body=Inquiry%20Type%3A%20Request%20a%20Service%0AFull%20Name%3A%20Sohaila%20QA%0ABusiness%20Email%3A%20qa%40example.com%0APhone%20%2F%20WhatsApp%3A%20%2B201012537915%0ACountry%3A%20Egypt%0ACompany%20%2F%20Brand%20%2F%20Project%20Name%3A%20Test%20Co%0ABusiness%20Type%20%2F%20Industry%3A%20Personal%20Brand%20%2F%20Expert%0AYour%20Role%20in%20the%20Business%3A%20Founder%20%2F%20Business%20Owner%0AService%20You're%20Interested%20In%3A%20Strategic%20Marketing%20Consultation%0A%0AProject%20%26%20Goals%3A%0AGrow%20premium%20offer%0A%0ANote%3A%20This%20message%20was%20prepared%20from%20the%20website%20inquiry%20form.%20A%20call%20is%20requested%20only%20if%20selected%20%E2%80%94%20this%20does%20not%20confirm%20a%20booking.%20Opening%20your%20email%20client%20does%20not%20confirm%20delivery.",
+        "mailtoHasRecipient": true,
+        "mailtoEncoded": true,
+        "payload::Request a Service": true,
+        "payload::Sohaila QA": true,
+        "payload::qa@example.com": true,
+        "payload::+201012537915": true,
+        "payload::Egypt": true,
+        "payload::Test Co": true,
+        "payload::Personal Brand / Expert": true,
+        "payload::Founder / Business Owner": true,
+        "payload::Strategic Marketing Consultation": true,
+        "payload::Grow premium offer": true,
+        "payload::does not confirm a booking": true,
+        "payload::does not confirm delivery": true
+      },
+      "nav": {
+        "themeDark": true,
+        "langAr": true,
+        "arDevBannerVisible": true,
+        "unavailableFeedback": true,
+        "accordionWorks": true,
+        "logoFilterHealthcare": true,
+        "pausePlayToggle": true
+      },
+      "console": []
+    },
+    {
+      "concept": "executive-contemporary",
+      "cta": [
+        {
+          "serviceId": "svc.partnership.consultation",
+          "requestServiceSelected": true,
+          "dropdown": "Strategic Marketing Consultation",
+          "expected": "Strategic Marketing Consultation",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.strategy",
+          "requestServiceSelected": true,
+          "dropdown": "Brand & Marketing Strategy Development",
+          "expected": "Brand & Marketing Strategy Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.retainer",
+          "requestServiceSelected": true,
+          "dropdown": "Ongoing Marketing & Growth Partnership",
+          "expected": "Ongoing Marketing & Growth Partnership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.partnership.fractional",
+          "requestServiceSelected": true,
+          "dropdown": "Fractional Marketing Leadership",
+          "expected": "Fractional Marketing Leadership",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.copy",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Sales Copywriting",
+          "expected": "High-Ticket Sales Copywriting",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.funnel",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Funnel Development",
+          "expected": "High-Ticket Funnel Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.ads",
+          "requestServiceSelected": true,
+          "dropdown": "High-Ticket Advertising Campaigns",
+          "expected": "High-Ticket Advertising Campaigns",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.brand-ads",
+          "requestServiceSelected": true,
+          "dropdown": "Business Brand Advertising & Growth",
+          "expected": "Business Brand Advertising & Growth",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        },
+        {
+          "serviceId": "svc.special.offer",
+          "requestServiceSelected": true,
+          "dropdown": "Product & Offer Development",
+          "expected": "Product & Offer Development",
+          "match": true,
+          "preservedName": true,
+          "onContact": true
+        }
+      ],
+      "form": {
+        "invalidCaught": true,
+        "mailto": "mailto:Sohaila.a.halim@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Request%20a%20Service%20%E2%80%94%20Sohaila%20Halim&body=Inquiry%20Type%3A%20Request%20a%20Service%0AFull%20Name%3A%20Sohaila%20QA%0ABusiness%20Email%3A%20qa%40example.com%0APhone%20%2F%20WhatsApp%3A%20%2B201012537915%0ACountry%3A%20Egypt%0ACompany%20%2F%20Brand%20%2F%20Project%20Name%3A%20Test%20Co%0ABusiness%20Type%20%2F%20Industry%3A%20Personal%20Brand%20%2F%20Expert%0AYour%20Role%20in%20the%20Business%3A%20Founder%20%2F%20Business%20Owner%0AService%20You're%20Interested%20In%3A%20Strategic%20Marketing%20Consultation%0A%0AProject%20%26%20Goals%3A%0AGrow%20premium%20offer%0A%0ANote%3A%20This%20message%20was%20prepared%20from%20the%20website%20inquiry%20form.%20A%20call%20is%20requested%20only%20if%20selected%20%E2%80%94%20this%20does%20not%20confirm%20a%20booking.%20Opening%20your%20email%20client%20does%20not%20confirm%20delivery.",
+        "mailtoHasRecipient": true,
+        "mailtoEncoded": true,
+        "payload::Request a Service": true,
+        "payload::Sohaila QA": true,
+        "payload::qa@example.com": true,
+        "payload::+201012537915": true,
+        "payload::Egypt": true,
+        "payload::Test Co": true,
+        "payload::Personal Brand / Expert": true,
+        "payload::Founder / Business Owner": true,
+        "payload::Strategic Marketing Consultation": true,
+        "payload::Grow premium offer": true,
+        "payload::does not confirm a booking": true,
+        "payload::does not confirm delivery": true
+      },
+      "nav": {
+        "themeDark": true,
+        "langAr": true,
+        "arDevBannerVisible": true,
+        "unavailableFeedback": true,
+        "logoFilterHealthcare": true
+      },
+      "console": []
+    }
+  ],
+  "matrix": [
+    {
+      "concept": "strategic-editorial",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "strategic-editorial",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "creative-authority",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "320x720",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "320x720",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "375x812",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "375x812",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "390x844",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "390x844",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "414x896",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "414x896",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "768x1024",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "768x1024",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1024x768",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1024x768",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1280x800",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1280x800",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1440x900",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1440x900",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1920x1080",
+      "lang": "en",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "light",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    },
+    {
+      "concept": "executive-contemporary",
+      "viewport": "1920x1080",
+      "lang": "ar",
+      "theme": "dark",
+      "overflow": false,
+      "clipped": [],
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "reviews/screenshots/strategic-editorial/en-light-desktop-1440.png",
+    "reviews/screenshots/strategic-editorial/en-light-mobile-390.png",
+    "reviews/screenshots/strategic-editorial/en-dark-desktop-1440.png",
+    "reviews/screenshots/strategic-editorial/en-dark-mobile-390.png",
+    "reviews/screenshots/strategic-editorial/ar-light-desktop-1440.png",
+    "reviews/screenshots/strategic-editorial/ar-light-mobile-390.png",
+    "reviews/screenshots/strategic-editorial/ar-dark-desktop-1440.png",
+    "reviews/screenshots/strategic-editorial/ar-dark-mobile-390.png",
+    "reviews/screenshots/creative-authority/en-light-desktop-1440.png",
+    "reviews/screenshots/creative-authority/en-light-mobile-390.png",
+    "reviews/screenshots/creative-authority/en-dark-desktop-1440.png",
+    "reviews/screenshots/creative-authority/en-dark-mobile-390.png",
+    "reviews/screenshots/creative-authority/ar-light-desktop-1440.png",
+    "reviews/screenshots/creative-authority/ar-light-mobile-390.png",
+    "reviews/screenshots/creative-authority/ar-dark-desktop-1440.png",
+    "reviews/screenshots/creative-authority/ar-dark-mobile-390.png",
+    "reviews/screenshots/executive-contemporary/en-light-desktop-1440.png",
+    "reviews/screenshots/executive-contemporary/en-light-mobile-390.png",
+    "reviews/screenshots/executive-contemporary/en-dark-desktop-1440.png",
+    "reviews/screenshots/executive-contemporary/en-dark-mobile-390.png",
+    "reviews/screenshots/executive-contemporary/ar-light-desktop-1440.png",
+    "reviews/screenshots/executive-contemporary/ar-light-mobile-390.png",
+    "reviews/screenshots/executive-contemporary/ar-dark-desktop-1440.png",
+    "reviews/screenshots/executive-contemporary/ar-dark-mobile-390.png"
+  ],
+  "axe": "unavailable \u2014 axe library not installed",
+  "lighthouse": "unavailable \u2014 not run in this harness",
+  "dashboardOk": true,
+  "summary": {
+    "contentFailures": 0,
+    "matrixFailures": 0,
+    "matrixTotal": 108,
+    "ctaFailures": 0,
+    "screenshotCount": 24
+  }
+}
