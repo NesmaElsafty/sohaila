@@ -26,7 +26,7 @@
 
 ---
 
-## Phase 02 — Planning Corrections & Pre-Design Preparation *(current)*
+## Phase 02 — Planning Corrections & Pre-Design Preparation
 
 - Correct brand tokens, accessible CTAs, typography direction  
 - Recover and lock contact form schema from SOW pages 13–14  
@@ -34,14 +34,13 @@
 - Copy/verify homepage-critical and curated assets into V2  
 - Correct GHL architecture + motion requirements  
 - Approve all three creative directions for exploration (not final selection)  
-- **Gate:** Pre-design approval → proceed to three homepage concepts  
-- **Status:** In progress / completing this pass  
+- **Status:** Complete  
 
 ---
 
-## Phase 03 — Three Complete Homepage Concepts
+## Phase 03 — Three Complete Homepage Concepts *(current complete — awaiting Phase 04 review)*
 
-Implement **three distinct, complete homepage concepts** inside V2 only:
+Implemented **three distinct, complete homepage concepts** inside V2:
 
 | Concept | Direction |
 |---|---|
@@ -57,9 +56,8 @@ Requirements for **each** concept:
 - Missing Arabic must not be presented as finalized  
 - Motion planned per design system; reduced-motion safe  
 
-**Do not** pick a winner during build.  
-**Do not** create three superficial theme skins.  
-**Gate:** Visual review of all three concepts  
+**Status:** Complete for exploration — see `concepts/`, `13-CONCEPT-REVIEW.md`, `14-PROTOTYPE-QA-REPORT.md`  
+**Gate:** Visual review of all three concepts (user)  
 
 ---
 
@@ -68,6 +66,7 @@ Requirements for **each** concept:
 - Compare A / B / C against high-ticket conversion, brand fidelity, accessibility, bilingual quality  
 - Select final direction (or approved hybrid)  
 - Freeze tokens, components, photography treatments  
+- **Status:** Not approved / not started  
 - **Gate:** Design selection approval  
 
 ---

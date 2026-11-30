@@ -1,0 +1,138 @@
+/* Concept C — Executive Contemporary */
+.sh-concept-c .sh-header--executive {
+  background: var(--sh-bg-main);
+  border-bottom: 1px solid var(--sh-border);
+}
+.sh-concept-c .sh-nav a {
+  font-size: 0.9rem; font-weight: 600; border-radius: 0.5rem;
+}
+.sh-concept-c .sh-nav a[aria-current="page"] {
+  background: var(--sh-bg-secondary); color: var(--sh-btn); padding-inline: 0.7rem;
+}
+
+.sh-concept-c .sh-hero { background: var(--sh-bg-surface); }
+.sh-concept-c .sh-hero__grid {
+  display: grid; grid-template-columns: 1.15fr 0.95fr 0.9fr; gap: 0.85rem; align-items: stretch;
+  min-height: 72vh;
+}
+.sh-concept-c .sh-hero__module {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1.25rem;
+  display: grid; align-content: center;
+}
+.sh-concept-c .sh-hero__module--media { padding: 0.55rem; }
+.sh-concept-c .sh-hero__module--media img {
+  width: 100%; height: 100%; min-height: 320px; object-fit: cover; border-radius: 0.75rem;
+}
+.sh-concept-c .sh-hero__name { font-size: clamp(2.6rem, 1.8rem + 3vw, 4.4rem); }
+.sh-concept-c .sh-hero__module--stats {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; padding: 1rem;
+}
+.sh-concept-c .sh-hero__module--stats .sh-stat {
+  background: var(--sh-bg-surface); border-radius: 0.75rem; padding: 0.85rem;
+}
+.sh-concept-c .sh-stat__value { font-size: clamp(1.8rem, 1.3rem + 1.4vw, 2.6rem); }
+
+.sh-concept-c .sh-industries-wrap {
+  display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 1rem; align-items: start;
+}
+.sh-concept-c .sh-industries--rail {
+  display: grid; gap: 0.4rem; background: var(--sh-bg-main); border: 1px solid var(--sh-border);
+  border-radius: 1rem; padding: 0.5rem;
+}
+.sh-concept-c .sh-industry {
+  width: 100%; text-align: start; border: 0; background: transparent; color: inherit;
+  padding: 0.85rem 0.9rem; border-radius: 0.65rem; cursor: pointer; font: inherit; font-weight: 600;
+}
+.sh-concept-c .sh-industry[aria-expanded="true"] { background: var(--sh-bg-secondary); color: var(--sh-btn); }
+.sh-concept-c .sh-industries__detail .sh-industry-panel { margin-top: 0; min-height: 14rem; }
+
+.sh-concept-c .sh-trusted__tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+.sh-concept-c .sh-trusted__viewport {
+  overflow: hidden; border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1rem; background: var(--sh-bg-main);
+}
+
+.sh-concept-c .sh-about__grid {
+  display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 1rem; align-items: stretch;
+}
+.sh-concept-c .sh-about__media,
+.sh-concept-c .sh-about__copy {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; overflow: hidden;
+}
+.sh-concept-c .sh-about__copy { padding: clamp(1.25rem, 3vw, 2rem); }
+.sh-concept-c .sh-about__media img { width: 100%; height: 100%; object-fit: cover; min-height: 360px; }
+
+.sh-concept-c .sh-exp-grid--executive {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.85rem;
+}
+.sh-concept-c .sh-exp {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1.1rem; display: grid; gap: 0.45rem;
+}
+.sh-concept-c .sh-exp--wide { grid-column: span 2; background: var(--sh-bg-secondary); }
+.sh-concept-c .sh-exp img { width: 56px; }
+.sh-concept-c .sh-exp h3 { margin: 0; font-size: 1.15rem; }
+
+.sh-concept-c .sh-impact__inner {
+  display: grid; gap: 0.75rem; background: var(--sh-bg-main); border: 1px solid var(--sh-border);
+  border-radius: 1rem; padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+.sh-concept-c .sh-impact__inner .sh-display { font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); max-width: 18ch; }
+
+.sh-concept-c .sh-markets__grid {
+  display: grid; grid-template-columns: 1fr 1.15fr; gap: 1rem;
+}
+.sh-concept-c .sh-markets__copy,
+.sh-concept-c .sh-markets__map {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1.25rem;
+}
+.sh-concept-c .sh-markets__list {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 1rem; padding-inline-start: 1.1rem;
+}
+
+.sh-concept-c .sh-cred__grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 1rem; }
+.sh-concept-c .sh-cred__copy,
+.sh-concept-c .sh-cred__art {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1.25rem;
+}
+.sh-concept-c .sh-cred__art img { width: 100%; border-radius: 0.5rem; }
+
+.sh-concept-c .sh-services--executive {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; margin-bottom: 1.5rem;
+}
+.sh-concept-c .sh-service {
+  border-radius: 1rem; box-shadow: var(--sh-shadow); border-color: transparent; background: var(--sh-bg-main);
+  outline: 1px solid var(--sh-border);
+}
+.sh-concept-c .sh-service__price {
+  display: inline-block; background: var(--sh-bg-secondary); padding: 0.2rem 0.55rem; border-radius: 0.4rem;
+}
+
+.sh-concept-c .sh-contact__grid {
+  display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 1rem; align-items: start;
+}
+.sh-concept-c .sh-contact__intro,
+.sh-concept-c .sh-contact__form {
+  background: var(--sh-bg-main); border: 1px solid var(--sh-border); border-radius: 1rem; padding: 1.25rem;
+}
+.sh-concept-c .sh-contact__intro { background: var(--sh-bg-secondary); }
+
+.sh-concept-c .sh-note { color: var(--sh-text-2); font-size: 0.86rem; }
+.sh-concept-c .sh-subhead { font-size: 1.2rem; margin: 1.25rem 0 0.65rem; }
+.sh-concept-c .sh-channels { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
+.sh-concept-c .sh-sec-head .sh-display { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.8rem); }
+
+@media (max-width: 1024px) {
+  .sh-concept-c .sh-hero__grid { grid-template-columns: 1fr 1fr; }
+  .sh-concept-c .sh-hero__module--stats { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .sh-concept-c .sh-hero__grid,
+  .sh-concept-c .sh-about__grid,
+  .sh-concept-c .sh-markets__grid,
+  .sh-concept-c .sh-cred__grid,
+  .sh-concept-c .sh-contact__grid,
+  .sh-concept-c .sh-industries-wrap,
+  .sh-concept-c .sh-exp-grid--executive,
+  .sh-concept-c .sh-services--executive { grid-template-columns: 1fr; }
+  .sh-concept-c .sh-exp--wide { grid-column: auto; }
+  .sh-concept-c .sh-hero__module--stats { grid-template-columns: 1fr 1fr; }
+}

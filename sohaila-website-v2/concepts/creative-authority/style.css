@@ -1,0 +1,162 @@
+/* Concept B — Creative Authority */
+.sh-concept-b .sh-header--creative {
+  background: color-mix(in srgb, var(--sh-brand) 92%, #000 8%);
+  border-bottom: 0;
+}
+.sh-concept-b .sh-header--creative .sh-nav a,
+.sh-concept-b .sh-header--creative .sh-chip { color: #fff; border-color: rgba(255,255,255,0.28); background: transparent; }
+.sh-concept-b .sh-header--creative .sh-chip[aria-pressed="true"] { background: #fff; color: var(--sh-btn); }
+.sh-concept-b .sh-header--creative .sh-nav a[aria-current="page"] { color: var(--sh-lime); }
+.sh-concept-b[data-theme="dark"] .sh-header--creative { background: #2d2029; }
+
+.sh-concept-b .sh-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(181,211,52,0.22), transparent 28%),
+    linear-gradient(135deg, var(--sh-brand) 0%, #c70b55 42%, var(--sh-bg-main) 42.1%);
+  color: #fff; padding-bottom: 0;
+}
+.sh-concept-b[data-theme="dark"] .sh-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(181,211,52,0.16), transparent 28%),
+    linear-gradient(135deg, #ed0c65 0%, #5a1238 42%, var(--sh-bg-main) 42.1%);
+}
+.sh-concept-b .sh-hero__grid {
+  display: grid; grid-template-columns: 1fr 1.05fr; gap: 2rem; align-items: center; min-height: 78vh;
+}
+.sh-concept-b .sh-hero__copy { color: #fff; position: relative; z-index: 2; }
+.sh-concept-b .sh-hero__copy .sh-eyebrow { color: var(--sh-lime); }
+.sh-concept-b .sh-hero__copy .sh-hero__support,
+.sh-concept-b .sh-hero__copy .sh-hero__role { color: rgba(255,255,255,0.88); }
+.sh-concept-b .sh-hero__name { font-size: clamp(3rem, 2rem + 5vw, 6rem); text-transform: uppercase; }
+.sh-concept-b[data-lang="ar"] .sh-hero__name { text-transform: none; }
+.sh-concept-b .sh-hero__graphic { position: relative; }
+.sh-concept-b .sh-hero__plane {
+  background: var(--sh-bg-main); padding: 0.85rem; transform: rotate(2deg);
+  box-shadow: var(--sh-shadow);
+}
+.sh-concept-b .sh-hero__plane img { width: 100%; height: min(62vh, 560px); object-fit: cover; }
+.sh-concept-b .sh-hero__mark {
+  position: absolute; width: min(46%, 240px); max-height: 140px; object-fit: contain;
+  inset-inline-end: -4%; bottom: -6%; opacity: 0.18; pointer-events: none;
+}
+.sh-concept-b .sh-hero__stats {
+  grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem;
+  background: var(--sh-bg-main); color: var(--sh-text); padding: 1.25rem; margin-top: 1rem;
+  border: 2px solid var(--sh-brand);
+}
+.sh-concept-b .sh-btn--ghost { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.55); }
+.sh-concept-b .sh-btn--ghost:hover { background: rgba(255,255,255,0.12); }
+
+.sh-concept-b .sh-industries--geo {
+  display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0.75rem;
+}
+.sh-concept-b .sh-industry {
+  aspect-ratio: 1 / 0.85; border: 0; border-radius: 1.25rem 0.35rem 1.25rem 0.35rem;
+  background: var(--sh-bg-surface); color: inherit; padding: 1rem; cursor: pointer; text-align: start;
+  box-shadow: inset 0 0 0 1px var(--sh-border); font: inherit;
+}
+.sh-concept-b .sh-industry:nth-child(3n) { background: color-mix(in srgb, var(--sh-brand) 12%, var(--sh-bg-surface)); }
+.sh-concept-b .sh-industry[aria-expanded="true"] { background: var(--sh-brand); color: #fff; }
+.sh-concept-b .sh-industry__name { font-family: var(--sh-font-display); font-size: 1.2rem; font-weight: 800; line-height: 1.15; }
+.sh-concept-b .sh-industries-wrap { display: grid; gap: 1rem; }
+
+.sh-concept-b .sh-trusted__viewport {
+  margin-top: 1rem; padding: 1rem; background: var(--sh-bg-main);
+  border: 2px solid var(--sh-brand); transform: rotate(-0.4deg);
+}
+
+.sh-concept-b .sh-about__grid {
+  display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 0; align-items: stretch;
+}
+.sh-concept-b .sh-about__media { background: var(--sh-brand); padding: 1rem; }
+.sh-concept-b .sh-about__media img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: normal; }
+.sh-concept-b .sh-about__copy {
+  background: var(--sh-bg-secondary); padding: clamp(1.5rem, 4vw, 3rem);
+  position: relative;
+}
+.sh-concept-b .sh-about__copy::before {
+  content: ""; position: absolute; width: 4rem; height: 4rem; inset-inline-end: 1rem; top: 1rem;
+  background: var(--sh-lime); border-radius: 50% 0 50% 50%; opacity: 0.55;
+}
+
+.sh-concept-b .sh-exp-grid--creative {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 0.85rem;
+}
+.sh-concept-b .sh-exp {
+  grid-column: span 4; background: var(--sh-bg-main); border: 1px solid var(--sh-border);
+  border-radius: 1.5rem 0.4rem; padding: 1.1rem; display: grid; gap: 0.5rem;
+}
+.sh-concept-b .sh-exp:nth-child(1) { grid-column: span 7; }
+.sh-concept-b .sh-exp:nth-child(2) { grid-column: span 5; }
+.sh-concept-b .sh-exp:nth-child(3) { grid-column: span 5; }
+.sh-concept-b .sh-exp:nth-child(4) { grid-column: span 7; }
+.sh-concept-b .sh-exp img { width: 64px; }
+.sh-concept-b .sh-exp h3 { margin: 0; font-family: var(--sh-font-display); font-size: 1.45rem; }
+
+.sh-concept-b .sh-impact__inner {
+  background: var(--sh-brand); color: #fff; padding: clamp(2rem, 5vw, 4rem);
+  border-radius: 0 2rem 0 2rem; position: relative; overflow: hidden;
+}
+.sh-concept-b .sh-impact__inner .sh-eyebrow { color: var(--sh-lime); }
+.sh-concept-b .sh-impact__inner .sh-note,
+.sh-concept-b .sh-impact__body { color: rgba(255,255,255,0.9); }
+.sh-concept-b .sh-impact__inner .sh-display { font-size: clamp(2.4rem, 1.6rem + 3vw, 4.4rem); max-width: 14ch; }
+
+.sh-concept-b .sh-markets__grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--sh-bg-surface);
+}
+.sh-concept-b .sh-markets__copy { padding: clamp(1.5rem, 4vw, 2.5rem); }
+.sh-concept-b .sh-markets__map { background: var(--sh-brand); padding: 1rem; display: grid; place-items: center; }
+.sh-concept-b .sh-markets__map img { width: 100%; background: #fff; padding: 0.5rem; }
+
+.sh-concept-b .sh-cred__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.sh-concept-b .sh-cred__copy { background: var(--sh-bg-secondary); padding: 1.5rem; border-radius: 1rem 0; }
+.sh-concept-b .sh-cred__art img { border-radius: 0 1rem; width: 100%; }
+
+.sh-concept-b .sh-services--creative {
+  display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; margin-bottom: 1.5rem;
+}
+.sh-concept-b .sh-service {
+  border-radius: 1.25rem 0.35rem; border: 2px solid var(--sh-border); background: var(--sh-bg-main);
+}
+.sh-concept-b .sh-service__label {
+  display: inline-block; background: var(--sh-brand); color: #fff; padding: 0.2rem 0.55rem; border-radius: 999px;
+}
+
+.sh-concept-b .sh-contact {
+  background: linear-gradient(180deg, var(--sh-brand), #a30945);
+  color: #fff;
+}
+.sh-concept-b .sh-contact .sh-eyebrow { color: var(--sh-lime); }
+.sh-concept-b .sh-contact a { color: #fff; }
+.sh-concept-b .sh-contact__grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 1.5rem; }
+.sh-concept-b .sh-contact .sh-form fieldset,
+.sh-concept-b .sh-contact .sh-field input,
+.sh-concept-b .sh-contact .sh-field select,
+.sh-concept-b .sh-contact .sh-field textarea {
+  background: rgba(255,255,255,0.96); color: #202020; border-color: rgba(255,255,255,0.35);
+}
+.sh-concept-b .sh-contact .sh-form__privacy { color: rgba(255,255,255,0.86); }
+
+.sh-concept-b .sh-note { color: var(--sh-text-2); font-size: 0.86rem; }
+.sh-concept-b .sh-subhead { font-family: var(--sh-font-display); font-size: 1.55rem; }
+.sh-concept-b .sh-channels { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
+
+@media (max-width: 900px) {
+  .sh-concept-b .sh-hero__grid,
+  .sh-concept-b .sh-about__grid,
+  .sh-concept-b .sh-markets__grid,
+  .sh-concept-b .sh-cred__grid,
+  .sh-concept-b .sh-contact__grid { grid-template-columns: 1fr; }
+  .sh-concept-b .sh-hero { background: linear-gradient(180deg, var(--sh-brand) 0%, var(--sh-brand) 38%, var(--sh-bg-main) 38%); }
+  .sh-concept-b .sh-hero__stats,
+  .sh-concept-b .sh-industries--geo,
+  .sh-concept-b .sh-services--creative { grid-template-columns: 1fr 1fr; }
+  .sh-concept-b .sh-exp,
+  .sh-concept-b .sh-exp:nth-child(n) { grid-column: span 12; }
+}
+@media (max-width: 560px) {
+  .sh-concept-b .sh-hero__stats,
+  .sh-concept-b .sh-industries--geo,
+  .sh-concept-b .sh-services--creative { grid-template-columns: 1fr; }
+}

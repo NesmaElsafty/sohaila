@@ -39,7 +39,7 @@
 
 - Positioning role; supporting description  
 - CTAs: **Work With Me**; **Explore My Work**  
-- Counters: **12+ Years of Experience**; **600+ Projects & Engagements**; **Working Since 2014**; **6+ Regional Markets**
+- Counters: **12+** / Years of Experience; **600+** / Projects & Engagements; **2014** / Working Since *(render year once)*; **6+** / Regional Markets
 
 V1 hero (legacy, not authoritative for V2 CTAs):  
 `SOHAILA HALIM` · `Brand, Marketing & Business Growth Strategist` · `Building Brands. Shaping Strategies. Driving Growth.` · services line · CTAs Explore Expertise / View Portfolio / Contact · only 2 counters.
@@ -86,6 +86,16 @@ Reference UX: mahmoudkholief.com “Trusted By” — animated logo cards (not t
 - **The Value Is in the Business Impact**  
 - Supporting paragraph from SOW p.6  
 - Additional outcome cards exist in V1 (pending approval for reuse on home)
+
+#### SOW page 6 image metrics — **pending confirmation** (do not publish as confirmed)
+
+| Value | Label | Status |
+|---|---|---|
+| AED 10M | Revenue generated for our clients. | pending-confirmation |
+| Up to 90% | Lead quality improvement. | pending-confirmation |
+| Up to 9x | Return on ad spend. | pending-confirmation |
+
+Same treatment across all three concepts: preserve approved written content only; do not display these as verified achievements unless separately approved.
 
 ### Home §08 — Industries & Markets (SOW exact)
 

@@ -103,8 +103,10 @@
             {
               "id": "home.hero.counter.since",
               "value": "2014",
-              "labelEn": "Working Since 2014",
-              "status": "locked"
+              "labelEn": "Working Since",
+              "status": "locked",
+              "displayPattern": "{label} {value}",
+              "note": "Render year only once; do not append 2014 again in label"
             },
             {
               "id": "home.hero.counter.markets",
@@ -327,7 +329,28 @@
               "Acquire & Convert the Right Customers",
               "Unlock Business Growth Opportunities"
             ]
-          }
+          },
+          "unverifiedImageMetricsPendingConfirmation": [
+            {
+              "value": "AED 10M",
+              "labelEn": "Revenue generated for our clients.",
+              "status": "pending-confirmation",
+              "source": "SOW page 6 image"
+            },
+            {
+              "value": "Up to 90%",
+              "labelEn": "Lead quality improvement.",
+              "status": "pending-confirmation",
+              "source": "SOW page 6 image"
+            },
+            {
+              "value": "Up to 9x",
+              "labelEn": "Return on ad spend.",
+              "status": "pending-confirmation",
+              "source": "SOW page 6 image"
+            }
+          ],
+          "publicDisplayPolicy": "Do not publish unverified image metrics as confirmed results unless separately approved."
         },
         {
           "order": 7,
@@ -425,7 +448,7 @@
                 "Actionable next-step guidance"
               ],
               "outcomeEn": "Clarity, direction, and a practical roadmap for your next decisions.",
-              "price": "",
+              "price": "$60",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -443,7 +466,7 @@
                 "Customer journey, funnel & growth roadmap"
               ],
               "outcomeEn": "A structured, execution-ready strategic plan aligned with your business goals.",
-              "price": "",
+              "price": "$400",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -461,7 +484,7 @@
                 "Growth initiatives & strategic advisory"
               ],
               "outcomeEn": "Consistent strategic direction, coordinated execution, and ongoing performance improvement.",
-              "price": "/month",
+              "price": "$600/month",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -479,7 +502,7 @@
                 "Growth strategy & executive advisory"
               ],
               "outcomeEn": "Stronger marketing leadership, accountability, and alignment with business objectives.",
-              "price": ",000",
+              "price": "$1,000",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -496,7 +519,7 @@
                 "Email & WhatsApp Sales Sequences",
                 "Paid Ad Scripts & Conversion Copy"
               ],
-              "price": "",
+              "price": "$500",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -513,7 +536,7 @@
                 "Lead Magnet & Assessment Funnels",
                 "Booking, Upsell & Follow-Up Journeys"
               ],
-              "price": ",000",
+              "price": "$1,000",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -530,7 +553,7 @@
                 "Retargeting & Lead Qualification",
                 "Campaign Performance & Funnel Optimization"
               ],
-              "price": "",
+              "price": "$800",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -547,7 +570,7 @@
                 "Multi-Platform Campaign Development",
                 "Performance Analysis & Optimization"
               ],
-              "price": "",
+              "price": "$800",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -564,7 +587,7 @@
                 "Value Proposition & Offer Architecture",
                 "Low-Ticket to High-Ticket Upsell Strategy"
               ],
-              "price": ",000",
+              "price": "$2,000",
               "ctaEn": "Request This Service",
               "status": "locked",
               "arabicStatus": "missing"
@@ -610,9 +633,9 @@
             "ref": "form.business-inquiry"
           },
           "behaviorNotes": [
-            "Email inquiry preparation flow",
+            "Email inquiry preparation flow only",
             "Single-service dropdown",
-            "No CRM/webhook/GHL form submission required at this stage"
+            "No CRM/webhook/GHL form submission modes"
           ]
         }
       ]
@@ -866,7 +889,7 @@
     },
     "behavior": {
       "type": "email-inquiry-preparation",
-      "description": "Prepare an email inquiry with the selected inquiry type and form values. No custom backend, CRM, payment, webhook, or GHL form submission required at this stage.",
+      "description": "Prepare an email inquiry with the selected inquiry type and form values. No custom backend, CRM, payment, webhook, or GHL form submission.",
       "serviceSelection": "single-dropdown",
       "submitLabelEn": "Prepare Service Request",
       "arabicStatus": "missing"
@@ -1026,10 +1049,12 @@
             "id": "form.projectGoals",
             "labelEn": "Tell Me About Your Project & Goals",
             "placeholderEn": "Share your business challenges, objectives, and what you're looking to achieve...",
-            "required": true,
+            "required": false,
             "type": "textarea",
             "status": "locked",
-            "arabicStatus": "missing"
+            "arabicStatus": "missing",
+            "requiredMarkerVisibleInReference": false,
+            "note": "No visible required marker in SOW form reference; not mandatory without approved requirement."
           }
         ]
       }
@@ -1052,7 +1077,18 @@
       "qualification score",
       "revenue",
       "multi-service selection"
-    ]
+    ],
+    "serviceIdToOption": {
+      "svc.partnership.consultation": "Strategic Marketing Consultation",
+      "svc.partnership.strategy": "Brand & Marketing Strategy Development",
+      "svc.partnership.retainer": "Ongoing Marketing & Growth Partnership",
+      "svc.partnership.fractional": "Fractional Marketing Leadership",
+      "svc.special.copy": "High-Ticket Sales Copywriting",
+      "svc.special.funnel": "High-Ticket Funnel Development",
+      "svc.special.ads": "High-Ticket Advertising Campaigns",
+      "svc.special.brand-ads": "Business Brand Advertising & Growth",
+      "svc.special.offer": "Product & Offer Development"
+    }
   },
   "missingArabicContentIds": [
     "nav.selected-work",

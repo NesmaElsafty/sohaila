@@ -47,9 +47,9 @@ Ratios vs WCAG AA: normal text **4.5:1**, large text / UI components **3.0:1**.
 
 | Token purpose | Hex / value | Notes |
 |---|---|---|
-| Accessible button fuchsia | `#C70B55` | Primary button fill (white label) |
-| Button hover | `#A30945` | ~7.83:1 with white |
-| Button active | `#8F083C` | Pressed state |
+| Accessible button fuchsia | `#C70B55` | Primary button fill (white label) — measured **5.82:1** |
+| Button hover | `#A30945` | White text — measured **7.83:1** (AA pass) |
+| Button active | `#8F083C` | Pressed state — measured **≥ AA** with white |
 | Soft fuchsia wash | `rgba(237, 12, 101, 0.08)` | Soft fills |
 | Soft blush border | `rgba(237, 12, 101, 0.14)` | Light Mode borders |
 | Warm neutral border | `rgba(80, 48, 62, 0.12)` | Light Mode dividers/surfaces |
@@ -103,7 +103,8 @@ Ratios vs WCAG AA: normal text **4.5:1**, large text / UI components **3.0:1**.
 | `--sh-accent-secondary` | `#B5D334` | Tiny details only |
 | `--sh-btn-primary-bg` | `#C70B55` | Accessible CTA (not lime) |
 | `--sh-btn-primary-text` | `#FFFFFF` | |
-| `--sh-btn-primary-hover` | `#ED0C65` | Brighter brand lift on hover OK if contrast holds for large UI |
+| `--sh-btn-primary-hover` | `#A30945` | Accessible hover — do **not** use `#ED0C65` for white normal text |
+| `--sh-btn-primary-active` | `#8F083C` | Active/pressed |
 | `--sh-border` | `rgba(251, 239, 243, 0.12)` | |
 | `--sh-nav-bg` / `--sh-footer-bg` | plum family | No pure black |
 
